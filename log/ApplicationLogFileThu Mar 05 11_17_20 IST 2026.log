@@ -1,0 +1,28 @@
+2026-03-05 11:17:20,770 [main]  INFO BaseTest:55 - Application started
+2026-03-05 11:17:20,774 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 11:17:20,775 [main]  INFO BaseTest:55 - Application started
+2026-03-05 11:17:20,776 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 11:18:20,932 [main]  INFO UserManagement:52 - The User management menu's string is : ユーザ管理
+2026-03-05 11:18:20,939 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:22,415 [main]  INFO UserManagement:68 - The product Key menu's string is : プロダクトキー
+2026-03-05 11:18:22,418 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:23,636 [main]  INFO UserManagement:82 - The Model and Options menu's string is : モデル＆オプション
+2026-03-05 11:18:23,639 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:24,859 [main]  INFO UserManagement:97 - The system menu's string is : システム
+2026-03-05 11:18:24,862 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:26,120 [main]  INFO UserManagement:114 - The My account string is : My Account
+2026-03-05 11:18:26,124 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:27,338 [main]  INFO UserManagement:129 - The Logout String  is : Logout
+2026-03-05 11:18:27,340 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:28,551 [main]  INFO UserManagement:145 - The administrator tab  String  is : 管理者
+2026-03-05 11:18:28,554 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:29,792 [main]  INFO UserManagement:160 - The user tab  String  is : ユーザ
+2026-03-05 11:18:29,795 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:31,003 [main]  INFO UserManagement:176 - The table header Administrator ID's string  is : 管理者ID
+2026-03-05 11:18:31,005 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:32,182 [main]  INFO UserManagement:191 - The table header name's string is : 名前
+2026-03-05 11:18:32,184 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:33,414 [main]  INFO UserManagement:207 - The table header email address's string is : メールアドレス
+2026-03-05 11:18:33,417 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:18:34,629 [main]  INFO UserManagement:222 - The table header region's string is : 地域
+2026-03-05 11:18:34,635 [main]  INFO BaseTest:111 - The Test case result is pass

@@ -1,0 +1,13 @@
+2026-03-05 11:42:07,048 [main]  INFO BaseTest:55 - Application started
+2026-03-05 11:42:07,052 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 11:42:07,054 [main]  INFO BaseTest:55 - Application started
+2026-03-05 11:42:07,054 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 11:43:13,397 [main]  INFO Modeloptions:52 - The Modeloptions menu's string is : モデル＆オプション
+2026-03-05 11:43:13,403 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:43:16,039 [main]  INFO Modeloptions:67 - The ModeloptionsfixString  is : モデル＆オプション
+2026-03-05 11:43:16,043 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:43:16,104 [main]  INFO Modeloptions:74 - Clicked on Modeloptions button....
+2026-03-05 11:43:17,301 [main]  INFO Modeloptions:82 - The MaintainModel string is : モデル管理
+2026-03-05 11:43:17,306 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 11:43:17,633 [main]  INFO BaseTest:76 - Current browser is closed
+2026-03-05 11:43:17,872 [main]  INFO BaseTest:78 - All the browser is quit

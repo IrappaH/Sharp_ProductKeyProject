@@ -1,0 +1,11 @@
+2026-03-05 16:06:24,769 [main]  INFO BaseTest:55 - Application started
+2026-03-05 16:06:24,773 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 16:06:24,774 [main]  INFO BaseTest:55 - Application started
+2026-03-05 16:06:24,775 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 16:07:27,280 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:27,583 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:27,833 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:27,916 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:27,997 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:28,061 [main]  INFO BaseTest:126 - The Test case result is skip
+2026-03-05 16:07:28,345 [main]  INFO BaseTest:76 - Current browser is closed

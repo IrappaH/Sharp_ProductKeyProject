@@ -1,0 +1,8 @@
+2026-03-05 10:08:46,709 [main]  INFO BaseTest:55 - Application started
+2026-03-05 10:08:46,713 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 10:08:46,714 [main]  INFO BaseTest:55 - Application started
+2026-03-05 10:08:46,714 [main]  INFO BaseTest:58 - reporter is initialized
+2026-03-05 10:09:49,899 [main]  INFO Modeloptions:57 - Clicked on Modeloptions button....
+2026-03-05 10:09:51,052 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 10:09:52,489 [main]  INFO BaseTest:111 - The Test case result is pass
+2026-03-05 10:09:52,968 [main]  INFO BaseTest:76 - Current browser is closed
