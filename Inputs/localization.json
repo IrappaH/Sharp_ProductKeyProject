@@ -1,0 +1,452 @@
+{
+  "stringlocalize": {
+   	
+	"UsermangString": {
+				"Japanese": "ユーザ管理",
+				"English": "User Management"
+			},
+			"UsermangString1": {
+							"Japanese": "ユーザ管理",
+							"English": "User Management"
+						},
+			"productKeyString": {
+						"Japanese": "プロダクトキー",
+						"English": "Product Key"
+					},
+					"ModelOptionsString": {
+						"Japanese": "モデル＆オプション",
+						"English": "Model & Options"
+					},
+					"ModelOptionsString1": {
+											"Japanese": "モデル＆オプション",
+											"English": "Model & Options"
+										},
+					"systemString": {
+						"Japanese": "システム",
+						"English": "System"
+					},
+					"systemString1": {
+											"Japanese": "システム",
+											"English": "System"
+										},
+					
+					"MyAccountString": {
+						"Japanese": "My Account",
+						"English": "My Account"
+					},
+					"MyAccountString1": {
+											"Japanese": "My Account",
+											"English": "My Account"
+										},
+					
+					"administratorTabString": {
+						"Japanese": "管理者",
+						"English": "administrator"
+					},
+					
+					"userTabString": {
+						"Japanese": "ユーザ",
+						"English": "User"
+					},
+					
+					"AdministratorID": {
+						"Japanese": "管理者ID",
+						"English": "Administrator ID"
+					},
+					"UserID": {
+						"Japanese": "ユーザID",
+						"English": "User ID"
+					},
+					"name": {
+						"Japanese": "名前",
+						"English": "name"
+					},
+					"name1": {
+						"Japanese": "名前",
+						"English": "name"
+			    	},
+					
+					"emailaddress": {
+						"Japanese": "メールアドレス",
+						"English": "email address"
+					},
+					"emailaddress1": {
+						"Japanese": "メールアドレス",
+						"English": "email address"
+					},
+					"region": {
+						"Japanese": "地域",
+						"English": "region"
+					},
+					"UserType": {
+						"Japanese": "ユーザタイプ",
+						"English": "UserType"
+					},
+					"action": {
+						"Japanese": "アクション",
+						"English": "action"
+					},
+					"action1": {
+				    	"Japanese": "アクション",
+						"English": "action"
+										},
+					"CreateNew": {
+						"Japanese": "新規作成",
+						"English": "Create new"
+					},
+					"CreateNew1": {
+						"Japanese": "新規作成",
+						"English": "Create new"
+					},
+					
+					"Cancelbutton": {
+						"Japanese": "キャンセル",
+						"English": "cancel"
+					},
+					"CancelButton1": {
+						"Japanese": "キャンセル",
+						"English": "cancel"
+					},
+					"Newadministratorregistrationstring": {
+						"Japanese": "管理者新規登録",
+						"English": "New administrator registration"
+					},
+					"newadministratorstring": {
+						"Japanese": "管理者を新規に登録してください。",
+						"English": "Please register a new administrator."
+					},
+					"AdministratorIDstring": {
+						"Japanese": "* 管理者ID",
+						"English": "Administrator ID"
+					},
+					"Administratornamestring1": {
+						"Japanese": "* 管理者名",
+						"English": "Administrator name"
+					},
+					"emailaddressstring1": {
+						"Japanese": "* メールアドレス",
+						"English": "email address"
+					},
+					"Retypestring": {
+						"Japanese": "* 再入力",
+						"English": "Retype"
+					},
+					"regionstring1": {
+						"Japanese": "地域",
+						"English": "region"
+					},
+					"Lockcontrolstring": {
+						"Japanese": "* ロック制御",
+						"English": "Lock control"
+					},
+					"administrationpermissionsstring": {
+						"Japanese": "特権管理権限を許可",
+						"English": "Allows privileged administration permissions"
+					},
+					"privilegedadministrationstring": {
+						"Japanese": "特権管理権限を許可",
+						"English": "Allows privileged administration permissions"
+					},
+					"setadministratorprivilegesstring": {
+						"Japanese": "指定ユーザの管理者権限を設定してください。",
+						"English": "Please set administrator privileges for the specified user."
+					},
+					"deletingproductkeystring": {
+						"Japanese": "プロダクトキーの登録データ表示および削除を許可",
+						"English": "Allows viewing and deleting product key registration data"
+					},
+					"Dealeraccountstring": {
+						"Japanese": "Dealerアカウントの管理を許可",
+						"English": "Allows you to manage your Dealer account"
+					},
+					"specialusersstring": {
+						"Japanese": "特殊ユーザに対する操作を許可する",
+						"English": "Allow operations for special users"
+					},
+					"SystemDataUserstring": {
+						"Japanese": "System Data User",
+						"English": "System Data User"
+					},
+					"UnlockUserstring": {
+						"Japanese": "Unlock User",
+						"English": "Unlock User"
+					},
+					"SpeedCTOUserstring": {
+						"Japanese": "Speed CTO User",
+						"English": "Speed CTO User"
+					},
+					"PasswordResetUserstring": {
+						"Japanese": "Password Reset User",
+						"English": "Password Reset User"
+					},
+					"Newuserregistrationstring": {
+						"Japanese": "ユーザの新規登録",
+						"English": "New user registration"
+					},
+					"newuseryouwanttocreatestring": {
+						"Japanese": "新規作成するユーザタイプを選択してください。",
+						"English": "Select the type of new user you want to create."
+					},
+					"Usertypestring": {
+						"Japanese": "* ユーザタイプ",
+						"English": "* User type"
+					},
+					"registerandfillstring": {
+											"Japanese": "ユーザを新規に登録してください。\n 下記のすべての項目に入力してください。",
+											"English": "Please register a new user\n.Please fill in all the fields below."
+										},
+					"UseIDstring": {
+						"Japanese": "* ユーザID",
+						"English": "* User ID"
+					},
+					"Usernamestring": {
+						"Japanese": "* ユーザ名",
+						"English": "* Username"
+					},
+					"passwordstring": {
+						"Japanese": "* パスワード",
+						"English": "* password"
+					},
+					"Reenterpasswordstring": {
+						"Japanese": "* パスワード（再入力）",
+						"English": "* Reenter password)"
+					},
+					"Lockcontrol1string": {
+						"Japanese": "* ロック制御",
+						"English": "* Lock control"
+					},
+					"close": {
+						"Japanese": "閉じる",
+						"English": "close"
+					},
+					
+					
+					"updatebtnString": {
+						"Japanese": "更新",
+						"English": "update"
+					},
+					
+					"Selectaction": {
+						"Japanese": "Select action",
+						"English": "Select action"
+					},
+					
+					"LogoutString": {
+						"Japanese": "Logout",
+						"English": "Logout"
+					},
+					"LogoutString1": {
+						"Japanese": "Logout",
+						"English": "Logout"
+					},
+					
+					"allthefieldsString1": {
+						"Japanese": "下記のすべての項目に入力してください。",
+						"English": "Please fill in all the fields below."
+					},
+					"MFPmodelID": {
+						"Japanese": "*MFPモデルID",
+						"English": "*MFP model ID"
+					},
+					"MFPserialnumber": {
+						"Japanese": "*MFPシリアル番号",
+						"English": "*MFP serial number"
+					},
+					"MFPOptionID": {
+						"Japanese": "*MFPオプションID",
+						"English": "*MFP Option ID"
+					},
+					"ViewDeleteString": {
+											"Japanese": "表示/削除",
+											"English": "View/Delete"
+										},
+					"ApplicationNumber": {
+						"Japanese": "*アプリケーション番号",
+						"English": "*Application Number"
+					},
+					"search": {
+						"Japanese": "検索",
+						"English": "search"
+					},
+					"reset": {
+						"Japanese": "リセット",
+						"English": "reset"
+					},
+					"BulkissuingofproductkeysString1": {
+						"Japanese": "プロダクトキーの一括発行",
+						"English": "Bulk issuing of product keys"
+					},
+					"ImportString": {
+						"Japanese": "インポート",
+						"English": "import"
+					},
+					"SystemString": {
+						"Japanese": "システム",
+						"English": "System"
+					},
+					"LogDisplayString": {
+						"Japanese": "ログ表示",
+						"English": "Log display"
+					},
+					"allthefieldsString": {
+						"Japanese": "下記の全ての項目に入力してください。",
+						"English": "Please fill in all the fields below."
+					},
+					"regionString": {
+						"Japanese": "*地域：",
+						"English": "*region:"
+					},
+					"StartdateandtimeString": {
+						"Japanese": "*開始日時：",
+						"English": "*Start date and time:"
+					},
+					"EnddateandtimeString": {
+						"Japanese": "*終了日時：",
+						"English": "*End date and time:"
+					},
+					"ReportbuttonString": {
+						"Japanese": "レポート",
+						"English": "Report"
+					},
+					"AdminEmailString": {
+						"Japanese": "管理者メール",
+						"English": "Admin Email"
+					},
+					"EmailallthefieldsString": {
+						"Japanese": "下記の全ての項目に入力してください。",
+						"English": "Please fill in all the fields below."
+					},
+					"AdministratornameString": {
+						"Japanese": "*管理者名",
+						"English": "*Administrator name"
+					},
+					"emailaddressString": {
+						"Japanese": "*メールアドレス",
+						"English": "* email address"
+					},
+					"CcemailaddressString": {
+						"Japanese": "Ccメールアドレス",
+						"English": "Cc email address"
+					},
+					"BccemailaddressString": {
+						"Japanese": "Bccメールアドレス",
+						"English": "Bcc email address"
+					},
+					"UpdateString": {
+						"Japanese": "更新",
+						"English": "update"
+					},
+					"settingString": {
+						"Japanese": "設定",
+						"English": "setting"
+					},
+					"settingallthefieldsString": {
+						"Japanese": "下記の全ての項目に入力してください。",
+						"English": "Please fill in all the fields below."
+					},
+					"MaximumpasswordattemptsString": {
+						"Japanese": "*パスワード最大回数",
+						"English": "*Maximum password attempts"
+					},
+					"NextFeatureIDString": {
+						"Japanese": "*次のFeature ID",
+						"English": "*Next Feature ID"
+					},
+					"BulkdeleteundeliveredkeysString": {
+						"Japanese": "*不達キーの一括削除",
+						"English": "*Bulk delete undelivered keys"
+					},
+					"UpdateString1": {
+						"Japanese": "更新",
+						"English": "update"
+					},
+					"serviceString": {
+						"Japanese": "サービス",
+						"English": "service"
+					},
+					"CurrentservicestatusString": {
+						"Japanese": "現状のサービスステータス",
+						"English": "Current service status"
+					},
+					"UpdateString2": {
+						"Japanese": "更新",
+						"English": "update"
+					},	
+					"KeyManagementString": {
+						"Japanese": "キー管理",
+						"English": "Key Management"
+					},
+					"systemMFPModelIDString": {
+						"Japanese": "MFPモデルID",
+						"English": "MFP Model ID"
+					},
+					"systemMFPserialnumberString": {
+						"Japanese": "MFPシリアル番号",
+						"English": "MFP serial number"
+					},
+					"systemMFPOptionIDString": {
+						"Japanese": "MFPオプションID",
+						"English": "MFP Option ID"
+					},
+					"systemApplicationNumberString": {
+						"Japanese": "アプリケーション番号",
+						"English": "Application Number"
+					},
+					"systemSearchString": {
+						"Japanese": "検索",
+						"English": "Search"
+					},	
+					"systemResetString": {
+						"Japanese": "リセット",
+						"English": "Reset"
+					},
+					"MyAccountString": {
+						"Japanese": "My Account",
+						"English": "My Account"
+					},
+					"MyAccountUserIDString": {
+						"Japanese": "ユーザID",
+						"English": "User ID"
+					},
+					"MyAccountUsernameString": {
+						"Japanese": "ユーザ名",
+						"English": "Username"
+					},
+					"MyAccountemailaddressString": {
+						"Japanese": "メールアドレス",
+						"English": "email address"
+					},	
+					"changeyourpasswordString": {
+						"Japanese": "パスワードを変更する場合には、以下の項目を入力してください。",
+						"English": "To change your password, please enter the following information:"
+					},
+					"CurrentPasswordString": {
+						"Japanese": "* 現在のパスワード",
+						"English": "* Current Password"
+					},
+					"NewpasswordString": {
+						"Japanese": "* 新パスワード",
+						"English": "* New password"
+					},
+					"ReenternewpasswordString": {
+						"Japanese": "* 再入力（新パスワード）",
+						"English": "* Re-enter (new password)"
+					},	
+					"changeString": {
+						"Japanese": "変更",
+						"English": "change"
+					},
+					"cancelString": {
+						"Japanese": "キャンセル",
+						"English": "cancel"
+					},																							
+						
+																																			
+					"BulkissuingofproductkeysString": {
+					"Japanese": "プロダクトキーの一括発行",
+					"English": "Bulk issuing of product keys"
+				}
+					
+   
+  }
+}
