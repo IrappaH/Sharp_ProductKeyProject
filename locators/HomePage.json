@@ -1,0 +1,61 @@
+{
+	"elements": {
+		"getUsermangString": {
+			"chrome": {
+				"xpath": "(//div/div/span/a)[1]"
+			},
+			"fireFox": {
+				"xpath": "(//div/div/span/a)[1]"
+			},
+			"msedge": {
+				"xpath": "(//div/div/span/a)[1]"
+			},
+			"safari": {
+				"xpath": "//div[(@class='contentsArea')]//h1"
+			}
+		},
+		"getProductkeyMenu": {
+			"chrome": {
+				"xpath": "(//div/div/span/a)[2]"
+			},
+			"fireFox": {
+				"xpath": "(//div/div/span/a)[2]"
+			},
+			"msedge": {
+				"xpath": "(//div/div/span/a)[2]"
+			},
+			"safari": {
+				"xpath": "//div[(@class='contentsArea')]//h1"
+			}
+		},
+		"getProductModelAndOptionMenu": {
+			"chrome": {
+				"xpath": "(//div/div/span/a)[3]"
+			},
+			"fireFox": {
+				"xpath": "(//div/div/span/a)[3]"
+			},
+			"msedge": {
+				"xpath": "(//div/div/span/a)[3]"
+			},
+			"safari": {
+				"xpath": "//div[(@class='contentsArea')]//h1"
+			}
+		},
+		
+		"getSystemMenu": {
+			"chrome": {
+				"xpath": "(//div/div/span/a)[4]"
+			},
+			"fireFox": {
+				"xpath": "(//div/div/span/a)[4]"
+			},
+			"msedge": {
+				"xpath": "(//div/div/span/a)[4]"
+			},
+			"safari": {
+				"xpath": "//div[(@class='contentsArea')]//h1"
+			}
+		}
+	}
+}

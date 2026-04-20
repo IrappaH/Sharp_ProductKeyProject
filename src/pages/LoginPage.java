@@ -56,18 +56,9 @@ public class LoginPage extends BasePage{
 		return this.uiControl("errorMsg").getText();
 	}
 	
-	public UserManagement login() throws Exception {
+	public HomePage homePage() throws Exception {
 		this.uiControl("LoginBtn").click();
-		return new UserManagement(this.getDriver());
-	}
-	
-	public Productkey login2() throws Exception {
-		this.uiControl("LoginBtn").click();
-		return new Productkey(this.getDriver());
-	}
-	public Modeloptions login3() throws Exception {
-		this.uiControl("LoginBtn").click();
-		return new Modeloptions(this.getDriver());
+		return new HomePage(this.getDriver());
 	}
 
 }

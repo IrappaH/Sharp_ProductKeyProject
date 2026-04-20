@@ -232,7 +232,7 @@
       "Japanese": "下記のすべての項目に入力してください。",
       "English": "Please fill in all the fields below."
     },
-    "MFPmodelID": {
+    "MFPmodelIDs": {
       "Japanese": "*MFPモデルID",
       "English": "*MFP model ID"
     },
@@ -732,7 +732,7 @@
       "Japanese": "*終了日時",
       "English": "*End Date"
     },
-    "Usertype": {
+    "starUsertype": {
       "Japanese": "*ユーザタイプ",
       "English": "*User Type"
     },
@@ -796,7 +796,7 @@
      "Japanese": "終了日時",
      "English": "End Date"
    },
-   "UsertypeString":{
+   "UsertypString":{
     "Japanese": "ユーザタイプ",
      "English": "User Type"
    },

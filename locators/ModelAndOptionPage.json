@@ -1,0 +1,2118 @@
+{
+	"elements": {
+		"getModeloptionsString": {
+			"chrome": {
+				"xpath": "/html/body/div[2]/div[1]/span[3]/a"
+			},
+			"fireFox": {
+				"xpath": "/html/body/div[2]/div[1]/span[3]/a"
+			},
+			"msedge": {
+				"xpath": "/html/body/div[2]/div[1]/span[3]/a"
+			},
+			"safari": {
+				"xpath": "/html/body/div[2]/div[1]/span[3]/a"
+			}
+		},
+		"getModeloptionsfixString": {
+			"chrome": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			},
+			"safari": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			}
+		},
+		"getMaintainModelString": {
+			"chrome": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
+			},
+			"safari": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
+			}
+		},
+		"getMaintainoption": {
+			"chrome": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[2]"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[2]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[2]"
+			},
+			"safari": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[2]"
+			}
+		},
+		"getUsageReport": {
+			"chrome": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[3]"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[3]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[3]"
+			},
+			"safari": {
+				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[3]"
+			}
+		},
+		"getReportModelandoption": {
+			"chrome": {
+				"xpath": "//a[@href='./ReportModelAndOption']"
+			},
+			"fireFox": {
+				"xpath": "//a[@href='./ReportModelAndOption']"
+			},
+			"msedge": {
+				"xpath": "//a[@href='./ReportModelAndOption']"
+			},
+			"safari": {
+				"xpath": "//a[@href='./ReportModelAndOption']"
+			}
+		},
+		"getModelID": {
+			"chrome": {
+				"xpath": "//span[text()='モデルID']"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			},
+			"safari": {
+				"xpath": "//*[@id='container']/div[1]/div[1]"
+			}
+		},
+		"getCreatebutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			}
+		},
+		"getSeriesname": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			}
+		},
+		"getModelname": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			}
+		},
+		"getOptionlist": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			}
+		},
+		"getImportbutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			}
+		},
+		"getExportbutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		},
+		"getCreatenewMFPString": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPモデル情報の新規作成']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPモデル情報の新規作成']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPモデル情報の新規作成']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPモデル情報の新規作成']"
+			}
+		},
+		"getMFPOptionlist": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			}
+		},
+		"getCountryControlflag": {
+			"chrome": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			}
+		},
+		"getModelIDString": {
+			"chrome": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデルID']"
+			}
+		},
+		"getSeriesnameString": {
+			"chrome": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='シリーズ名']"
+			}
+		},
+		"getModelnameString": {
+			"chrome": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデル名']"
+			}
+		},
+		"getStatusdropdown": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getStartdate": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddate": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getMFPOption": {
+			"chrome": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"fireFox": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"msedge": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"safari": {
+				"xpath": "//h4[text()='MFP Option']"
+			}
+		},
+		"getJapanString": {
+			"chrome": {
+				"xpath": "//label[text()='日本']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='日本']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='日本']"
+			},
+			"safari": {
+				"xpath": "//label[text()='日本']"
+			}
+		},
+		"getAllCountries": {
+			"chrome": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"safari": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			}
+		},
+		"getCreatenew": {
+			"chrome": {
+				"xpath": "//input[@id='submit-form']"
+			},
+			"fireFox": {
+				"xpath": "//input[@id='submit-form']"
+			},
+			"msedge": {
+				"xpath": "//input[@id='submit-form']"
+			},
+			"safari": {
+				"xpath": "//input[@id='submit-form']"
+			}
+		},
+		"getCancelbutton": {
+			"chrome": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"safari": {
+				"xpath": "//button[@class='custom-button']"
+			}
+		},
+		"getImportanewMFPModel": {
+			"chrome": {
+				"xpath": "//h3[text()='新規MFPモデルのインポート']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='新規MFPモデルのインポート']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='新規MFPモデルのインポート']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='新規MFPモデルのインポート']"
+			}
+		},
+		"getCSVfile": {
+			"chrome": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			}
+		},
+		"getCSVfile1": {
+			"chrome": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"safari": {
+				"xpath": "//th[text()='CSVファイル']"
+			}
+		},
+		"getImport": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"cancelbtn": {
+			"chrome": {
+				"id": "close-modal"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"safari": {
+				"xpath": "//button[@class='custom-button']"
+			}
+		},
+		"getCancel": {
+			"chrome": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"safari": {
+				"xpath": "//button[@class='custom-button']"
+			}
+		},
+		"getExportMFPInformation": {
+			"chrome": {
+				"xpath": "//p[text()='全MFPモデル情報のエクスポート']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='全MFPモデル情報のエクスポート']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='全MFPモデル情報のエクスポート']"
+			},
+			"safari": {
+				"xpath": "//p[text()='全MFPモデル情報のエクスポート']"
+			}
+		},
+		"getExportfilename": {
+			"chrome": {
+				"xpath": "//p[text()='下記のファイル名でエクスポートされます。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='下記のファイル名でエクスポートされます。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='下記のファイル名でエクスポートされます。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='下記のファイル名でエクスポートされます。']"
+			}
+		},
+		"getCSV": {
+			"chrome": {
+				"xpath": "(//div/p)[3]"
+			},
+			"fireFox": {
+				"xpath": "//*[@id='userActionForm']/div/div/p[2]"
+			},
+			"msedge": {
+				"xpath": "//*[@id='userActionForm']/div/div/p[2]"
+			},
+			"safari": {
+				"xpath": "//*[@id='userActionForm']/div/div/p[2]"
+			}
+		},
+		"getExportbuttonString": {
+			"chrome": {
+				"xpath": "//input[@id='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@id='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@id='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@id='submit']"
+			}
+		},
+		"getCancelbuttonString": {
+			"chrome": {
+				"xpath": "//input[@id='close-modal']"
+			},
+			"fireFox": {
+				"xpath": "//input[@id='close-modal']"
+			},
+			"msedge": {
+				"xpath": "//input[@id='close-modal']"
+			},
+			"safari": {
+				"xpath": "//input[@id='close-modal']"
+			}
+		},
+		"getMFPModel": {
+			"chrome": {
+				"xpath": "//a[@href='/AdminWeb/ViewMFPModel?modelId=AD 3500']"
+			},
+			"fireFox": {
+				"xpath": "(//td[@class='dt-head-center sorting_1'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//td[@class='dt-head-center sorting_1'])[2]"
+			},
+			"safari": {
+				"xpath": "(//td[@class='dt-head-center sorting_1'])[2]"
+			}
+		},
+		"getMFPModeldetail": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPモデルの詳細情報']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPモデルの詳細情報']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPモデルの詳細情報']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPモデルの詳細情報']"
+			}
+		},
+		"getMFPModelID": {
+			"chrome": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデルID']"
+			}
+		},
+		"getdetailsString": {
+			"chrome": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='シリーズ名']"
+			}
+		},
+		"getStatusString": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getMFPModelname": {
+			"chrome": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデル名']"
+			}
+		},
+		"getStartdateString": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddateString": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getMFPOptionlistString": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			}
+		},
+		"getMFPOptionString": {
+			"chrome": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"fireFox": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"msedge": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"safari": {
+				"xpath": "//h4[text()='MFP Option']"
+			}
+		},
+		"getCountryControlflagString": {
+			"chrome": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			}
+		},
+		"getJapanCountryString": {
+			"chrome": {
+				"xpath": "//label[text()='日本']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='日本']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='日本']"
+			},
+			"safari": {
+				"xpath": "//label[text()='日本']"
+			}
+		},
+		"getAllCountriesString": {
+			"chrome": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"safari": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			}
+		},
+		"getChangebutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		},
+		"getDeletebutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			}
+		},
+		"getClosebutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			}
+		},
+		"getDeleteMFPinformation": {
+			"chrome": {
+				"xpath": "//p[@class='dataSetWindowTitle']"
+			},
+			"fireFox": {
+				"xpath": "//p[@class='dataSetWindowTitle']"
+			},
+			"msedge": {
+				"xpath": "//p[@class='dataSetWindowTitle']"
+			},
+			"safari": {
+				"xpath": "//p[@class='dataSetWindowTitle']"
+			}
+		},
+		"getYesbutton": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getNobutton": {
+			"chrome": {
+				"xpath": "//input[@type='button']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='button']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='button']"
+			},
+			"safari": {
+				"xpath": "//input[@type='button']"
+			}
+		},
+		"getChangeMFPinformation": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPモデル情報の変更']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPモデル情報の変更']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPモデル情報の変更']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPモデル情報の変更']"
+			}
+		},
+		"getModelIDString1": {
+			"chrome": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデルID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデルID']"
+			}
+		},
+		"getdetailsString1": {
+			"chrome": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='シリーズ名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='シリーズ名']"
+			}
+		},
+		"getModelname1String": {
+			"chrome": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='モデル名']"
+			},
+			"safari": {
+				"xpath": "//th[text()='モデル名']"
+			}
+		},
+		"getStatus": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getStartdate1": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddate1": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getMFPlist": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプションリスト']"
+			}
+		},
+		"getAvailable": {
+			"chrome": {
+				"xpath": "//h4[text()='Available']"
+			},
+			"fireFox": {
+				"xpath": "//h4[text()='Available']"
+			},
+			"msedge": {
+				"xpath": "//h4[text()='Available']"
+			},
+			"safari": {
+				"xpath": "//h4[text()='Available']"
+			}
+		},
+		"getMFPOption1": {
+			"chrome": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"fireFox": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"msedge": {
+				"xpath": "//h4[text()='MFP Option']"
+			},
+			"safari": {
+				"xpath": "//h4[text()='MFP Option']"
+			}
+		},
+		"getControlflag": {
+			"chrome": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='国別表示制御フラグ']"
+			}
+		},
+		"getJapanCountry": {
+			"chrome": {
+				"xpath": "//label[text()='日本']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='日本']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='日本']"
+			},
+			"safari": {
+				"xpath": "//label[text()='日本']"
+			}
+		},
+		"getAllCountry": {
+			"chrome": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			},
+			"safari": {
+				"xpath": "//label[text()='海外（以下の全ての国が発行対象）']"
+			}
+		},
+		"getUpdatebutton": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getCancelbuttonString1": {
+			"chrome": {
+				"xpath": "//input[@type='button']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='button']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='button']"
+			},
+			"safari": {
+				"xpath": "//input[@type='button']"
+			}
+		},
+		"getOptionID": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[1]"
+			}
+		},
+		"getPrefix": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[2]"
+			}
+		},
+		"getPrimenumberforcheck": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[3]"
+			}
+		},
+		"getPrimenumber": {
+			"chrome": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"fireFox": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"msedge": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			},
+			"safari": {
+				"xpath": "(//span[@class='dt-column-title'])[4]"
+			}
+		},
+		"getCreatebutton1": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[3]"
+			}
+		},
+		"getImportbutton1": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			}
+		},
+		"getExportbutton1": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		},
+		"getCreatenewMFPOption": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプション情報の新規作成']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプション情報の新規作成']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプション情報の新規作成']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプション情報の新規作成']"
+			}
+		},
+		"getOptionIDString": {
+			"chrome": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプションID']"
+			}
+		},
+		"getPrefixString": {
+			"chrome": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"safari": {
+				"xpath": "//th[text()='プレフィックス値']"
+			}
+		},
+		"getPrimenumberforcheck1": {
+			"chrome": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='チェック用の素数']"
+			}
+		},
+		"getPrimenumber1": {
+			"chrome": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='算出用素数']"
+			}
+		},
+		"getOptionNumber": {
+			"chrome": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプション番号']"
+			}
+		},
+		"getStatus1": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getStartdate2": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddate2": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getUsertype": {
+			"chrome": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			}
+		},
+		"getCreate": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getCancel1": {
+			"chrome": {
+				"xpath": "//button[@type='button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@type='button']"
+			},
+			"msedge": {
+				"xpath": "//button[@type='button']"
+			},
+			"safari": {
+				"xpath": "//button[@type='button']"
+			}
+		},
+		"getImportMFPOption": {
+			"chrome": {
+				"xpath": "//h3[text()='新規MFPオプションのインポート']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='新規MFPオプションのインポート']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='新規MFPオプションのインポート']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='新規MFPオプションのインポート']"
+			}
+		},
+		"getSelectfolder": {
+			"chrome": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='CSVファイルを指定してください。']"
+			}
+		},
+		"getCSVString": {
+			"chrome": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='CSVファイル']"
+			},
+			"safari": {
+				"xpath": "//th[text()='CSVファイル']"
+			}
+		},
+		"getImportString": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getCancelbutton1": {
+			"chrome": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"safari": {
+				"xpath": "//button[@class='custom-button']"
+			}
+		},
+		"getExportMFPOption": {
+			"chrome": {
+				"xpath": "//p[text()='全MFPオプション情報のエクスポート']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='全MFPオプション情報のエクスポート']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='全MFPオプション情報のエクスポート']"
+			},
+			"safari": {
+				"xpath": "//p[text()='全MFPオプション情報のエクスポート']"
+			}
+		},
+		"getMFPOption2": {
+			"chrome": {
+				"xpath": "//a[@href='/AdminWeb/ViewMFPOption?optionId=346&prefix=MX']"
+			},
+			"fireFox": {
+				"xpath": "//a[@href='/AdminWeb/ViewMFPOption?optionId=346&prefix=MX']"
+			},
+			"msedge": {
+				"xpath": "//a[@href='/AdminWeb/ViewMFPOption?optionId=346&prefix=MX']"
+			},
+			"safari": {
+				"xpath": "//a[@href='/AdminWeb/ViewMFPOption?optionId=346&prefix=MX']"
+			}
+		},
+		"getDetailinformation": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプションの詳細情報']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプションの詳細情報']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプションの詳細情報']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプションの詳細情報']"
+			}
+		},
+		"getOptionID1": {
+			"chrome": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプションID']"
+			}
+		},
+		"getPrefix1": {
+			"chrome": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"safari": {
+				"xpath": "//th[text()='プレフィックス値']"
+			}
+		},
+		"getPrimenumberforcheck2": {
+			"chrome": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='チェック用の素数']"
+			}
+		},
+		"getPrimenumber2": {
+			"chrome": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='算出用素数']"
+			}
+		},
+		"getOptionnumber1": {
+			"chrome": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプション番号']"
+			}
+		},
+		"getStatus2": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getStartdate3": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddate3": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getUsertypeString": {
+			"chrome": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			}
+		},
+		"getChangebutton1": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		},
+		"getClosebutton1": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			}
+		},
+		"getChangeMFPOption": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPオプション情報の変更']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPオプション情報の変更']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPオプション情報の変更']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPオプション情報の変更']"
+			}
+		},
+		"getCorrectMFPinformation": {
+			"chrome": {
+				"xpath": "//p[text()='MFPオプション情報を修正してください。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='MFPオプション情報を修正してください。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='MFPオプション情報を修正してください。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='MFPオプション情報を修正してください。']"
+			}
+		},
+		"getOptionID2": {
+			"chrome": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプションID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプションID']"
+			}
+		},
+		"getPrefix2": {
+			"chrome": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='プレフィックス値']"
+			},
+			"safari": {
+				"xpath": "//th[text()='プレフィックス値']"
+			}
+		},
+		"getPrimenumberforcheck3": {
+			"chrome": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='チェック用の素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='チェック用の素数']"
+			}
+		},
+		"getPrimenumber3": {
+			"chrome": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='算出用素数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='算出用素数']"
+			}
+		},
+		"getOptionnumber2": {
+			"chrome": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='オプション番号']"
+			},
+			"safari": {
+				"xpath": "//th[text()='オプション番号']"
+			}
+		},
+		"getStatus3": {
+			"chrome": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ステータス']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ステータス']"
+			}
+		},
+		"getStartdate4": {
+			"chrome": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='開始日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='開始日時']"
+			}
+		},
+		"getEnddate4": {
+			"chrome": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='終了日時']"
+			},
+			"safari": {
+				"xpath": "//th[text()='終了日時']"
+			}
+		},
+		"getUsertype1": {
+			"chrome": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='ユーザタイプ']"
+			}
+		},
+		"getUpdatebuttonString": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getCancelbutton2": {
+			"chrome": {
+				"xpath": "//button[@type='button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@type='button']"
+			},
+			"msedge": {
+				"xpath": "//button[@type='button']"
+			},
+			"safari": {
+				"xpath": "//button[@type='button']"
+			}
+		},
+		"getselectdateString": {
+			"chrome": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			}
+		},
+		"getStartdate5": {
+			"chrome": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"safari": {
+				"xpath": "//label[text()='開始日時：']"
+			}
+		},
+		"getEnddate5": {
+			"chrome": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"safari": {
+				"xpath": "//label[text()='終了日時：']"
+			}
+		},
+		"getReportString": {
+			"chrome": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='custom-button']"
+			},
+			"safari": {
+				"xpath": "//button[@class='custom-button']"
+			}
+		},
+		"getdate": {
+			"chrome": {
+				"xpath": "//p[@class='fileselect']"
+			},
+			"fireFox": {
+				"xpath": "//p[@class='fileselect']"
+			},
+			"msedge": {
+				"xpath": "//p[@class='fileselect']"
+			},
+			"safari": {
+				"xpath": "//p[@class='fileselect']"
+			}
+		},
+		"getNumberofaccesses": {
+			"chrome": {
+				"xpath": "//th[text()='アクセス件数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='アクセス件数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='アクセス件数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='アクセス件数']"
+			}
+		},
+		"getNumberofproductkeyissue": {
+			"chrome": {
+				"xpath": "//th[text()='プロダクトキー発行件数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='プロダクトキー発行件数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='プロダクトキー発行件数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='プロダクトキー発行件数']"
+			}
+		},
+		"getInquiries": {
+			"chrome": {
+				"xpath": "//th[text()='問い合わせ数']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='問い合わせ数']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='問い合わせ数']"
+			},
+			"safari": {
+				"xpath": "//th[text()='問い合わせ数']"
+			}
+		},
+		"getReissue": {
+			"chrome": {
+				"xpath": "//th[text()='再発行（画面で確認）']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='再発行（画面で確認）']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='再発行（画面で確認）']"
+			},
+			"safari": {
+				"xpath": "//th[text()='再発行（画面で確認）']"
+			}
+		},
+		"getReissueenquirybyemail": {
+			"chrome": {
+				"xpath": "//th[text()='再発行（メールによる問い合わせ）']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='再発行（メールによる問い合わせ）']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='再発行（メールによる問い合わせ）']"
+			},
+			"safari": {
+				"xpath": "//th[text()='再発行（メールによる問い合わせ）']"
+			}
+		},
+		"getInquiryaboutissueerror": {
+			"chrome": {
+				"xpath": "//th[text()='発行エラーの問い合わせ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='発行エラーの問い合わせ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='発行エラーの問い合わせ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='発行エラーの問い合わせ']"
+			}
+		},
+		"getInquiryaboutusage": {
+			"chrome": {
+				"xpath": "//th[text()='使用方法の問い合わせ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='使用方法の問い合わせ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='使用方法の問い合わせ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='使用方法の問い合わせ']"
+			}
+		},
+		"getBugfixingrequest": {
+			"chrome": {
+				"xpath": "//th[text()='不具合修正依頼']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='不具合修正依頼']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='不具合修正依頼']"
+			},
+			"safari": {
+				"xpath": "//th[text()='不具合修正依頼']"
+			}
+		},
+		"getOtherenquiries": {
+			"chrome": {
+				"xpath": "//th[text()='その他問い合わせ']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='その他問い合わせ']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='その他問い合わせ']"
+			},
+			"safari": {
+				"xpath": "//th[text()='その他問い合わせ']"
+			}
+		},
+		"getExprorttoCSVbutton": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		},
+		"getExprortreport": {
+			"chrome": {
+				"xpath": "//p[text()='レポートのエクスポート']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='レポートのエクスポート']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='レポートのエクスポート']"
+			},
+			"safari": {
+				"xpath": "//p[text()='レポートのエクスポート']"
+			}
+		},
+		"getExportbutton2": {
+			"chrome": {
+				"xpath": "//button[@class='button submitButton']"
+			},
+			"fireFox": {
+				"xpath": "//button[@class='button submitButton']"
+			},
+			"msedge": {
+				"xpath": "//button[@class='button submitButton']"
+			},
+			"safari": {
+				"xpath": "//button[@class='button submitButton']"
+			}
+		},
+		"getCancelbutton3": {
+			"chrome": {
+				"xpath": "//input[@type='submit']"
+			},
+			"fireFox": {
+				"xpath": "//input[@type='submit']"
+			},
+			"msedge": {
+				"xpath": "//input[@type='submit']"
+			},
+			"safari": {
+				"xpath": "//input[@type='submit']"
+			}
+		},
+		"getCancelbutton4": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[2]"
+			}
+		},
+		"getpleaseselectdate": {
+			"chrome": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"fireFox": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"msedge": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			},
+			"safari": {
+				"xpath": "//p[text()='期間を指定してください。']"
+			}
+		},
+		"getregion": {
+			"chrome": {
+				"xpath": "//label[text()='地域：']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='地域：']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='地域：']"
+			},
+			"safari": {
+				"xpath": "//label[text()='地域：']"
+			}
+		},
+		"getStartdate6": {
+			"chrome": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='開始日時：']"
+			},
+			"safari": {
+				"xpath": "//label[text()='開始日時：']"
+			}
+		},
+		"getEnddate6": {
+			"chrome": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"fireFox": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"msedge": {
+				"xpath": "//label[text()='終了日時：']"
+			},
+			"safari": {
+				"xpath": "//label[text()='終了日時：']"
+			}
+		},
+		"getUsagebutton": {
+			"chrome": {
+				"xpath": "//button[@id='submit-form']"
+			},
+			"fireFox": {
+				"xpath": "//button[@id='submit-form']"
+			},
+			"msedge": {
+				"xpath": "//button[@id='submit-form']"
+			},
+			"safari": {
+				"xpath": "//button[@id='submit-form']"
+			}
+		},
+		"getReportofissuerMFPModelandMFPOption": {
+			"chrome": {
+				"xpath": "//h3[text()='MFPモデルとオプションの発行状況']"
+			},
+			"fireFox": {
+				"xpath": "//h3[text()='MFPモデルとオプションの発行状況']"
+			},
+			"msedge": {
+				"xpath": "//h3[text()='MFPモデルとオプションの発行状況']"
+			},
+			"safari": {
+				"xpath": "//h3[text()='MFPモデルとオプションの発行状況']"
+			}
+		},
+		"getIndex": {
+			"chrome": {
+				"xpath": "//td[text()='Index']"
+			},
+			"fireFox": {
+				"xpath": "//td[text()='Index']"
+			},
+			"msedge": {
+				"xpath": "//td[text()='Index']"
+			},
+			"safari": {
+				"xpath": "//td[text()='Index']"
+			}
+		},
+		"getModelorseries": {
+			"chrome": {
+				"xpath": "//td[text()='Model/Series']"
+			},
+			"fireFox": {
+				"xpath": "//td[text()='Model/Series']"
+			},
+			"msedge": {
+				"xpath": "//td[text()='Model/Series']"
+			},
+			"safari": {
+				"xpath": "//td[text()='Model/Series']"
+			}
+		},
+		"getExportbutton3": {
+			"chrome": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"fireFox": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"msedge": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			},
+			"safari": {
+				"xpath": "(//button[@class='custom-button'])[1]"
+			}
+		}
+	}
+}
