@@ -14,34 +14,7 @@
 				"xpath": "//div[(@class='contentsArea')]//h1"
 			}
 		},
-		"getReportModelandoption": {
-			"chrome": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[4]"
-			},
-			"fireFox": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[4]"
-			},
-			"msedge": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[4]"
-			},
-			"safari": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[4]"
-			}
-		},
-		"getMaintainModelString": {
-			"chrome": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
-			},
-			"fireFox": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
-			},
-			"msedge": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
-			},
-			"safari": {
-				"xpath": "//*[@id='content']/div[1]/div[1]/div[1]/table/tbody/tr/th[1]"
-			}
-		},
+		
 		"getCreatebutton": {
 			"chrome": {
 				"xpath": "(//button[@class='custom-button'])[3]"
@@ -56,6 +29,7 @@
 				"xpath": "(//button[@class='custom-button'])[3]"
 			}
 		},
+		
 		"getModelID": {
 			"chrome": {
 				"xpath": "//span[text()='モデルID']"
@@ -70,6 +44,7 @@
 				"xpath": "(//span[@class='dt-column-title'])[1]"
 			}
 		},
+		
 		"getSeriesname": {
 			"chrome": {
 				"xpath": "(//span[@class='dt-column-title'])[2]"
@@ -84,6 +59,7 @@
 				"xpath": "(//span[@class='dt-column-title'])[1]"
 			}
 		},
+		
 		"homePagelogoimg": {
 			"chrome": {
 				"xpath": "//div[@class='mdl-layout--fixed-header']/div/div/span/img"
@@ -98,6 +74,7 @@
 				"xpath": "//div[@class='mdl-layout--fixed-header']/div/div/span/img"
 			}
 		},
+		
 		"defaultSelectedUsermngmentString": {
 			"chrome": {
 				"xpath": "(//div[@class='page-title-container']/div)[1]"
@@ -112,93 +89,11 @@
 				"xpath": "//div[(@class='contentsArea')]//h1"
 			}
 		},
-		"getUsermangString": {
+		
+
+		"StringRegNewUser": {
 			"chrome": {
-				"xpath": "(//div/div/span/a)[1]"
-			},
-			"fireFox": {
-				"xpath": "(//div/div/span/a)[1]"
-			},
-			"msedge": {
-				"xpath": "(//div/div/span/a)[1]"
-			},
-			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
-			}
-		},
-		"getProductkeyMenu": {
-			"chrome": {
-				"xpath": "(//div/div/span/a)[2]"
-			},
-			"fireFox": {
-				"xpath": "(//div/div/span/a)[2]"
-			},
-			"msedge": {
-				"xpath": "(//div/div/span/a)[2]"
-			},
-			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
-			}
-		},
-		"getProductModelAndOptionMenu": {
-			"chrome": {
-				"xpath": "(//div/div/span/a)[3]"
-			},
-			"fireFox": {
-				"xpath": "(//div/div/span/a)[3]"
-			},
-			"msedge": {
-				"xpath": "(//div/div/span/a)[3]"
-			},
-			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
-			}
-		},
-		"getSystemMenu": {
-			"chrome": {
-				"xpath": "(//div/div/span/a)[4]"
-			},
-			"fireFox": {
-				"xpath": "(//div/div/span/a)[4]"
-			},
-			"msedge": {
-				"xpath": "(//div/div/span/a)[4]"
-			},
-			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
-			}
-		},
-		"getMyAccountBtn": {
-			"chrome": {
-				"xpath": "(//div/div/span/a)[5]"
-			},
-			"fireFox": {
-				"xpath": "(//div/div/span/a)[5]"
-			},
-			"msedge": {
-				"xpath": "(//div/div/span/a)[5]"
-			},
-			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
-			}
-		},
-		"administratorTab": {
-			"chrome": {
-				"xpath": "(//tbody/tr/th)[1]"
-			},
-			"fireFox": {
-				"xpath": "(//tbody/tr/th)[1]"
-			},
-			"msedge": {
-				"xpath": "(//tbody/tr/th)[1]"
-			},
-			"safari": {
-				"xpath": ""
-			}
-		},
-		"userTab": {
-			"chrome": {
-				"xpath": "(//tbody/tr/th)[2]/a"
+				"xpath": "//p[contains(., 'ユーザを新規に登録してください。')]"
 			},
 			"fireFox": {
 				"xpath": "(//tbody/tr/th)[2]/a"
@@ -210,23 +105,12 @@
 				"xpath": "(//tbody/tr/th)[2]/a"
 			}
 		},
-		"AdministratorID": {
+		
+		
+
+		"UserIDFrmUserTab": {
 			"chrome": {
-				"xpath": "(//thead/tr/th/div/span)[1]"
-			},
-			"fireFox": {
-				"xpath": "(//thead/tr/th/div/span)[1]"
-			},
-			"msedge": {
-				"xpath": "(//thead/tr/th/div/span)[1]"
-			},
-			"safari": {
-				"xpath": ""
-			}
-		},
-		"UserID": {
-			"chrome": {
-				"xpath": "(//thead/tr/th/div/span)[1]"
+				"xpath": "//span[normalize-space()='ユーザID']"
 			},
 			"fireFox": {
 				"xpath": "(//thead/tr/th/div/span)[1]"
@@ -252,15 +136,16 @@
 				"xpath": ""
 			}
 		},
-		"name1": {
+		
+		"NameFromUsertabHeader": {
 			"chrome": {
-				"xpath": "(//thead/tr/th/div/span)[3]"
+				"xpath": "//span[normalize-space()='名前']"
 			},
 			"fireFox": {
-				"xpath": "(//thead/tr/th/div/span)[3]"
+				"xpath": "//span[normalize-space()='名前']"
 			},
 			"msedge": {
-				"xpath": "(//thead/tr/th/div/span)[3]"
+				"xpath": "//span[normalize-space()='名前']"
 			},
 			"safari": {
 				"xpath": ""
@@ -280,7 +165,7 @@
 				"xpath": ""
 			}
 		},
-		"emailAddress1": {
+		"emailAddressFrmUserTab": {
 			"chrome": {
 				"xpath": "(//thead/tr/th/div/span)[5]"
 			},
@@ -308,12 +193,12 @@
 				"xpath": ""
 			}
 		},
-		"UserType": {
+		"UserTypeFrmUserTab": {
 			"chrome": {
-				"xpath": "(//thead/tr/th/div/span)[7]"
+				"xpath": "//span[text()='ユーザタイプ']"
 			},
 			"fireFox": {
-				"xpath": "(//thead/tr/th/div/span)[7]"
+				"xpath": "//span[text()='ユーザタイプ']"
 			},
 			"msedge": {
 				"xpath": "(//thead/tr/th/div/span)[7]"
@@ -336,7 +221,7 @@
 				"xpath": ""
 			}
 		},
-		"Action1": {
+		"ActionFrmUserTab": {
 			"chrome": {
 				"xpath": "(//thead/tr/th/div/span)[9]"
 			},
@@ -378,9 +263,25 @@
 				"xpath": "//p[text()='管理者を新規に登録してください。']"
 			}
 		},
-		"AdministratorIDstring": {
+		
+		"AdministratorIDStringFrmCreateNew": {
 			"chrome": {
 				"xpath": "//th[text()='管理者ID']"
+			},
+			"fireFox": {
+				"xpath": "//th[text()='管理者ID']"
+			},
+			"msedge": {
+				"xpath": "//th[text()='管理者ID']"
+			},
+			"safari": {
+				"xpath": "//th[text()='管理者ID']"
+			}
+		},
+		
+		"AdministratorIDstring": {
+			"chrome": {
+				"xpath": "//span[text()='管理者ID']"
 			},
 			"fireFox": {
 				"xpath": "//th[text()='管理者ID']"
@@ -616,7 +517,7 @@
 				"xpath": ""
 			}
 		},
-		"Createbutton1": {
+		"CreatebuttonFrmUserTab": {
 			"chrome": {
 				"xpath": "//button[text()='新規作成']"
 			},
@@ -644,7 +545,7 @@
 				"xpath": "//button[text()='キャンセル']"
 			}
 		},
-		"CreateNewbutton1": {
+		"CreateNewbuttonFrmUserTab": {
 			"chrome": {
 				"xpath": "//input[@value='新規作成']"
 			},
@@ -714,7 +615,7 @@
 				"xpath": "//button[text()='キャンセル']"
 			}
 		},
-		"CancelButton1": {
+		"CancelButtonFrmUserTab": {
 			"chrome": {
 				"xpath": "//button[text()='キャンセル']"
 			},
@@ -758,7 +659,7 @@
 		},
 		"Usertypestring": {
 			"chrome": {
-				"xpath": "//th[text()='ユーザタイプ']"
+				"xpath": "//th[normalize-space()='* ユーザタイプ']"
 			},
 			"fireFox": {
 				"xpath": "//th[text()='ユーザタイプ']"
@@ -798,7 +699,7 @@
 				"xpath": "//th[text()='ユーザID']"
 			}
 		},
-		"Usernamestring": {
+		"UserNameString": {
 			"chrome": {
 				"xpath": "//th[text()='ユーザ名']"
 			},
@@ -812,7 +713,7 @@
 				"xpath": "//th[text()='ユーザ名']"
 			}
 		},
-		"passwordstring": {
+		"passwordString": {
 			"chrome": {
 				"xpath": "//th[text()='パスワード']"
 			},
@@ -826,7 +727,7 @@
 				"xpath": "//th[text()='パスワード']"
 			}
 		},
-		"Reenterpasswordstring": {
+		"ReEnterPasswordString": {
 			"chrome": {
 				"xpath": "//th[text()='パスワード（再入力）']"
 			},
@@ -840,7 +741,7 @@
 				"xpath": "//th[text()='パスワード（再入力）']"
 			}
 		},
-		"Lockcontrol1string": {
+		"LockControlStringFrmUsertab": {
 			"chrome": {
 				"xpath": "//th[text()='ロック制御']"
 			},

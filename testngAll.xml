@@ -5,9 +5,11 @@
 		value="properties\chrome\config.properties" />
 	<test thread-count="5" name="Test">
 		<classes>
-		
-			 <class name="test.script.Productkey"/>  <class name="test.script.ModelAndOptionTest"/>
-				<class name="test.script.SystemTabTest"/> <class name="test.script.UserManagementTest"/> 
+		 	<class name="test.script.ModelAndOptionTest"/> 
+			<class name="test.script.SystemTabTest"/> 
+		    <class name="test.script.Productkey"/> 
+			<class name="test.script.UserManagementAdminTab"/> 
+			<class name="test.script.UserManagementUserTab"/> 
 		</classes>
 	</test> <!-- Test -->
 </suite> <!-- Suite -->

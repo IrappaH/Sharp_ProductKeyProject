@@ -15,11 +15,11 @@ import pages.HomePage;
 import pages.LoginPage;
 import pages.ProductkeyPage;
 import tests.InitialTestSetup;
+import util.CSPErrorDetection;
 
 public class Productkey extends InitialTestSetup {
 	HomePage homePage = null;
 	ProductkeyPage pkPage = null;
-	String projectPath = System.getProperty("user.dir");
 	
 	private SoftAssert softassert = null;
 	
@@ -31,19 +31,25 @@ public class Productkey extends InitialTestSetup {
 		LoginPage loginPage = goToLoginPage();
 		loginPage.userNameTxtbox().sendKeys(getConfiguredUser());		
 		loginPage.passwordTxtbox().sendKeys(getConfiguredPassword());
-		homePage = loginPage.homePage();
-		
-		
-			
+		homePage = loginPage.homePage();						
 	}	
 
 
-	@Test(priority = 7, groups = { "StringVerification", "UI" })
-	public void VerifyViewDeleteIsDisplayed() throws Exception {
+	@Test(priority = 1, groups = { "StringVerification", "UI" })
+	public void verifyViewDeleteIsDisplayed() throws Exception {
 		setTestDesc("Verify that ViewDelete String is displayed");
 		softassert = new SoftAssert();
-		homePage.getProductKeyTab().click();
+		homePage.getProductKeyMenu().click();
 		pkPage = new ProductkeyPage(getDriver());
+		boolean detectCSPError = CSPErrorDetection.detectCSPError(getDriver());
+		if (detectCSPError == true) {
+			test.log(LogStatus.FAIL, "The CSP is detected... : " + detectCSPError);
+		} else {
+			test.log(LogStatus.PASS, "No CSP found....: ");
+		}
+		String usermngString = homePage.getUsermanagementMenu().getText();
+		softassert.assertEquals(usermngString, getLocalizedMessage("UsermangString"));
+
 		UIControl ViewDeleteString = pkPage.ViewDeleteString();		
 		softassert.assertEquals(ViewDeleteString.getText(), getLocalizedMessage("ViewDeleteString"));
 		if(ViewDeleteString.getText().equals(getLocalizedMessage("ViewDeleteString"))) {
@@ -55,8 +61,8 @@ public class Productkey extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	
-	@Test(priority = 8, groups = { "StringVerification", "UI" })
-	public void VerifyBulkissuingofproductkeysIsDisplayed() throws Exception {
+	@Test(priority = 2, groups = { "StringVerification", "UI" })
+	public void verifyBulkissuingofproductkeysIsDisplayed() throws Exception {
 		setTestDesc("Verify that Bulkissuingofproductkeys String is displayed");
 		softassert = new SoftAssert();
 		UIControl BulkissuingofproductkeysString = pkPage.BulkissuingofproductkeysString();		
@@ -69,8 +75,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + BulkissuingofproductkeysString.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 9, groups = { "StringVerification", "UI" })
-	public void VerifyPleasefillinallthefieldsbelowIsDisplayed() throws Exception {
+	@Test(priority = 3, groups = { "StringVerification", "UI" })
+	public void verifyPleasefillinallthefieldsbelowIsDisplayed() throws Exception {
 		setTestDesc("Verify that allthefields String is displayed");
 		softassert = new SoftAssert();
 		UIControl allthefieldsString1 = pkPage.allthefieldsString1();		
@@ -83,8 +89,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + allthefieldsString1.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 10, groups = { "StringVerification", "UI" })
-	public void VerifyMFPmodelIDIsDisplayed() throws Exception {
+	@Test(priority = 4, groups = { "StringVerification", "UI" })
+	public void verifyMFPmodelIDIsDisplayed() throws Exception {
 		setTestDesc("Verify that MFPmodelID String is displayed");
 		softassert = new SoftAssert();
 		UIControl MFPmodelID = pkPage.MFPmodelID();		
@@ -97,8 +103,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + MFPmodelID.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 11, groups = { "StringVerification", "UI" })
-	public void VerifyMFPserialnumberIsDisplayed() throws Exception {
+	@Test(priority = 5, groups = { "StringVerification", "UI" })
+	public void verifyMFPserialnumberIsDisplayed() throws Exception {
 		setTestDesc("Verify that MFPserialnumber String is displayed");
 		softassert = new SoftAssert();
 		UIControl MFPserialnumber = pkPage.MFPserialnumber();		
@@ -111,8 +117,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + MFPserialnumber.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 12, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOptionIDIsDisplayed() throws Exception {
+	@Test(priority = 6, groups = { "StringVerification", "UI" })
+	public void verifyMFPOptionIDIsDisplayed() throws Exception {
 		setTestDesc("Verify that MFPOptionID String is displayed");
 		softassert = new SoftAssert();
 		UIControl MFPOptionID = pkPage.MFPOptionID();		
@@ -125,8 +131,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + MFPOptionID.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 13, groups = { "StringVerification", "UI" })
-	public void VerifyApplicationNumberIsDisplayed() throws Exception {
+	@Test(priority = 7, groups = { "StringVerification", "UI" })
+	public void verifyApplicationNumberIsDisplayed() throws Exception {
 		setTestDesc("Verify that ApplicationNumber String is displayed");
 		softassert = new SoftAssert();
 		UIControl ApplicationNumber = pkPage.ApplicationNumber();		
@@ -139,8 +145,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + ApplicationNumber.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 14, groups = { "StringVerification", "UI" })
-	public void VerifysearchIsDisplayed() throws Exception {
+	@Test(priority = 8, groups = { "StringVerification", "UI" })
+	public void verifysearchIsDisplayed() throws Exception {
 		setTestDesc("Verify that search String is displayed");
 		softassert = new SoftAssert();
 		   UIControl search = pkPage.search();    
@@ -160,8 +166,8 @@ public class Productkey extends InitialTestSetup {
 
 		    softassert.assertAll();
 	}
-	@Test(priority = 15, groups = { "StringVerification", "UI" })
-    public void VerifyresetIsDisplayed() throws Exception {
+	@Test(priority = 9, groups = { "StringVerification", "UI" })
+    public void verifyresetIsDisplayed() throws Exception {
 		setTestDesc("Verify that reset String is displayed");
 		softassert = new SoftAssert();
 		UIControl reset = pkPage.reset();		
@@ -180,9 +186,9 @@ public class Productkey extends InitialTestSetup {
 
 	    softassert.assertAll();
 	}
-	@Test(priority = 16, groups = { "StringVerification", "UI" })
-	public void VerifyBulkissuingofproductkey1sIsDisplayed() throws Exception {
-		setTestDesc("Verify that Bulkissuingofproductkey1 String is displayed");
+	@Test(priority = 10, groups = { "StringVerification", "UI" })
+	public void verifyBulkissuingofproductkey1sIsDisplayed() throws Exception {
+		setTestDesc("verify that Bulkissuingofproductkey1 String is displayed");
 		softassert = new SoftAssert();
 		pkPage.BulkissuingofproductkeysString().click();
 		UIControl BulkissuingofproductkeysString1 = pkPage.BulkissuingofproductkeysString1();		
@@ -195,8 +201,8 @@ public class Productkey extends InitialTestSetup {
 		logger.info("The Logout String  is : " + BulkissuingofproductkeysString1.getText());		
 		softassert.assertAll();
 	}
-	@Test(priority = 17, groups = { "StringVerification", "UI" })
-	public void VerifyImportStringIsDisplayed() throws Exception {
+	@Test(priority = 11, groups = { "StringVerification", "UI" })
+	public void verifyImportStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that ImportString String is displayed");
 		softassert = new SoftAssert();
 		UIControl ImportString = pkPage.ImportString();		

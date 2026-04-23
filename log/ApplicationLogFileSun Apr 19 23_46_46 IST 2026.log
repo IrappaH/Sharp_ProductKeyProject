@@ -1,8 +1,0 @@
-2026-04-19 23:46:46,332 [main]  INFO BaseTest:63 - Application started
-2026-04-19 23:46:46,333 [main]  INFO BaseTest:66 - reporter is initialized
-2026-04-19 23:46:46,334 [main]  INFO BaseTest:63 - Application started
-2026-04-19 23:46:46,335 [main]  INFO BaseTest:66 - reporter is initialized
-2026-04-19 23:47:49,841 [main]  INFO ModelAndOptionTest:620 - The Exportbutton String is : キャンセル
-2026-04-19 23:47:50,947 [main]  INFO BaseTest:119 - The Test case result is pass
-2026-04-19 23:47:51,295 [main]  INFO BaseTest:84 - Current browser is closed
-2026-04-19 23:47:51,434 [main]  INFO BaseTest:86 - All the browser is quit

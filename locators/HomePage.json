@@ -1,61 +1,285 @@
 {
 	"elements": {
-		"getUsermangString": {
+		"UsermanagementMenu": {
 			"chrome": {
-				"xpath": "(//div/div/span/a)[1]"
+				"xpath": "//a[normalize-space()='ユーザ管理']"
 			},
 			"fireFox": {
-				"xpath": "(//div/div/span/a)[1]"
+				"xpath": "//a[normalize-space()='ユーザ管理']"
 			},
 			"msedge": {
-				"xpath": "(//div/div/span/a)[1]"
+				"xpath": "//a[normalize-space()='ユーザ管理']"
 			},
 			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
+				"xpath": "//a[normalize-space()='ユーザ管理']"
 			}
-		},
-		"getProductkeyMenu": {
+		},	
+		
+		
+		"AdminTabFrmUsermanagement": {
 			"chrome": {
-				"xpath": "(//div/div/span/a)[2]"
+				"xpath": "//th[normalize-space()='管理者']"
 			},
 			"fireFox": {
-				"xpath": "(//div/div/span/a)[2]"
+				"xpath": "//th[normalize-space()='管理者']"
 			},
 			"msedge": {
-				"xpath": "(//div/div/span/a)[2]"
+				"xpath": "//th[normalize-space()='管理者']"
 			},
 			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
+				"xpath": "//th[normalize-space()='管理者']"
 			}
 		},
-		"getProductModelAndOptionMenu": {
+		
+		"UserTabFrmUsermanagement": {
 			"chrome": {
-				"xpath": "(//div/div/span/a)[3]"
+				"xpath": "//th[normalize-space()='ユーザ']"
 			},
 			"fireFox": {
-				"xpath": "(//div/div/span/a)[3]"
+				"xpath": "//th[normalize-space()='ユーザ']"
 			},
 			"msedge": {
-				"xpath": "(//div/div/span/a)[3]"
+				"xpath": "//th[normalize-space()='ユーザ']"
+			},
+			"safari": {
+				"xpath": "//th[normalize-space()='ユーザ']"
+			}
+		},
+		
+		"ProductkeyMenu": {
+			"chrome": {
+				"xpath": "(//div/div/span/a)[2]"
+			},
+			"fireFox": {
+				"xpath": "(//div/div/span/a)[2]"
+			},
+			"msedge": {
+				"xpath": "(//div/div/span/a)[2]"
 			},
 			"safari": {
 				"xpath": "//div[(@class='contentsArea')]//h1"
 			}
 		},
 		
-		"getSystemMenu": {
+		"BulkIssuanceTabFrmProductKeyMenu": {
 			"chrome": {
-				"xpath": "(//div/div/span/a)[4]"
+				"xpath": "//a[normalize-space()='プロダクトキーの一括発行']"
 			},
 			"fireFox": {
-				"xpath": "(//div/div/span/a)[4]"
+				"xpath": "//a[normalize-space()='プロダクトキーの一括発行']"
 			},
 			"msedge": {
-				"xpath": "(//div/div/span/a)[4]"
+				"xpath": "//a[normalize-space()='プロダクトキーの一括発行']"
 			},
 			"safari": {
-				"xpath": "//div[(@class='contentsArea')]//h1"
+				"xpath": "//a[normalize-space()='プロダクトキーの一括発行']"
+			}
+		},
+		"ShowDeleteTabFrmProductKeyMenu": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='表示/削除']"
+			},
+			"fireFox": {
+				"xpath": "//th[normalize-space()='表示/削除']"
+			},
+			"msedge": {
+				"xpath": "//th[normalize-space()='表示/削除']"
+			},
+			"safari": {
+				"xpath": "//th[normalize-space()='表示/削除']"
+			}
+		},
+		
+		"ProductModelAndOptionMenu": {
+			"chrome": {
+				"xpath": "//a[normalize-space()='モデル＆オプション']"
+			},
+			"fireFox": {
+				"xpath": "//a[normalize-space()='モデル＆オプション']"
+			},
+			"msedge": {
+				"xpath": "//a[normalize-space()='モデル＆オプション']"
+			},
+			"safari": {
+				"xpath": "//a[normalize-space()='モデル＆オプション']"
+			}
+		},
+		
+		"ModelmanagementTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='モデル管理']"
+			},
+			"fireFox": {
+				"xpath": "//th[normalize-space()='モデル管理']"
+			},
+			"msedge": {
+				"xpath": "//th[normalize-space()='モデル管理']"
+			},
+			"safari": {
+				"xpath": "//th[normalize-space()='モデル管理']"
+			}
+		},
+		"OptionmanagementTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='オプション管理']"
+			},
+			"fireFox": {
+				"xpath": "//th[normalize-space()='オプション管理']"
+			},
+			"msedge": {
+				"xpath": "//th[normalize-space()='オプション管理']"
+			},
+			"safari": {
+				"xpath": "//th[normalize-space()='オプション管理']"
+			}
+		},
+		
+		"ReportTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='レポート']"
+			},
+			"fireFox": {
+				"xpath": "//th[normalize-space()='レポート']"
+			},
+			"msedge": {
+				"xpath": "//th[normalize-space()='レポート']"
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},		
+		
+		
+		"ProductReportTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='製品レポート']"
+			},
+			"fireFox": {
+				"xpath": "//th[normalize-space()='製品レポート']"
+			},
+			"msedge": {
+				"xpath": "//th[normalize-space()='製品レポート']"
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		
+		
+		"getSystemMenu": {
+			"chrome": {
+				"xpath": "//a[normalize-space()='システム']"
+			},
+			"fireFox": {
+				"xpath": "//a[normalize-space()='システム']"
+			},
+			"msedge": {
+				"xpath": "//a[normalize-space()='システム']"
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		
+		"LogDisplayTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='ログ表示']"
+			},
+			"fireFox": {
+				"xpath": ""
+			},
+			"msedge": {
+				"xpath": ""
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		"AdminEmailTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='管理者メール']"
+			},
+			"fireFox": {
+				"xpath": ""
+			},
+			"msedge": {
+				"xpath": ""
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		"SettingTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='設定']"
+			},
+			"fireFox": {
+				"xpath": ""
+			},
+			"msedge": {
+				"xpath": ""
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		"ServiceTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='サービス']"
+			},
+			"fireFox": {
+				"xpath": ""
+			},
+			"msedge": {
+				"xpath": ""
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		"KeymanagementTab": {
+			"chrome": {
+				"xpath": "//th[normalize-space()='キー管理']"
+			},
+			"fireFox": {
+				"xpath": ""
+			},
+			"msedge": {
+				"xpath": ""
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		
+		"MyAccountBtn": {
+			"chrome": {
+				"xpath": "//a[normalize-space()='My Account']"
+			},
+			"fireFox": {
+				"xpath": "//a[normalize-space()='My Account']"
+			},
+			"msedge": {
+				"xpath": "//a[normalize-space()='My Account']"
+			},
+			"safari": {
+				"xpath": ""
+			}
+		},
+		"LogoutBtn": {
+			"chrome": {
+				"xpath": "//a[normalize-space()='Logout']"
+			},
+			"fireFox": {
+				"xpath": "//a[normalize-space()='Logout']"
+			},
+			"msedge": {
+				"xpath": "//a[normalize-space()='Logout']"
+			},
+			"safari": {
+				"xpath": ""
 			}
 		}
+		
 	}
 }

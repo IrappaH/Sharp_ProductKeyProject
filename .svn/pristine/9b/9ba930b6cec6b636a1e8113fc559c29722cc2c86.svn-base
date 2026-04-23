@@ -1,0 +1,985 @@
+{
+  "stringlocalize": {
+    "UsermangString": {
+      "Japanese": "ユーザ管理",
+      "English": "User Management"
+    },
+    "UsermangString1": {
+      "Japanese": "ユーザ管理",
+      "English": "User Management"
+    },
+    "productKeyString": {
+      "Japanese": "プロダクトキー",
+      "English": "Product Key"
+    },
+    "ModelOptionsString": {
+      "Japanese": "モデル＆オプション",
+      "English": "Model & Options"
+    },
+    "ModelOptionsString1": {
+      "Japanese": "モデル＆オプション",
+      "English": "Model & Options"
+    },
+    "systemString": {
+      "Japanese": "システム",
+      "English": "System"
+    },
+    "systemString1": {
+      "Japanese": "システム",
+      "English": "System"
+    },
+    "MyAccountString": {
+      "Japanese": "My Account",
+      "English": "My Account"
+    },
+    "MyAccountString1": {
+      "Japanese": "My Account",
+      "English": "My Account"
+    },
+    "administratorTabString": {
+      "Japanese": "管理者",
+      "English": "administrator"
+    },
+    "userTabString": {
+      "Japanese": "ユーザ",
+      "English": "User"
+    },
+    "AdministratorID": {
+      "Japanese": "管理者ID",
+      "English": "Administrator ID"
+    },
+    "UserID": {
+      "Japanese": "ユーザID",
+      "English": "User ID"
+    },
+    "name": {
+      "Japanese": "名前",
+      "English": "name"
+    },
+    "name1": {
+      "Japanese": "名前",
+      "English": "name"
+    },
+    "emailaddress": {
+      "Japanese": "メールアドレス",
+      "English": "email address"
+    },
+    "emailaddress1": {
+      "Japanese": "メールアドレス",
+      "English": "email address"
+    },
+    "region": {
+      "Japanese": "地域",
+      "English": "region"
+    },
+    "UserType": {
+      "Japanese": "ユーザタイプ",      
+      "English": "UserType"
+    },
+    "action": {
+      "Japanese": "アクション",
+      "English": "action"
+    },
+    "action1": {
+      "Japanese": "アクション",
+      "English": "action"
+    },
+    "CreateNew": {
+      "Japanese": "新規作成",
+      "English": "Create new"
+    },
+    "CreateNew1": {
+      "Japanese": "新規作成",
+      "English": "Create new"
+    },
+    "Cancelbutton": {
+      "Japanese": "キャンセル",
+      "English": "cancel"
+    },
+    "CancelButton1": {
+      "Japanese": "キャンセル",
+      "English": "cancel"
+    },
+    "Newadministratorregistrationstring": {
+      "Japanese": "管理者新規登録",
+      "English": "New administrator registration"
+    },
+    "newadministratorstring": {
+      "Japanese": "管理者を新規に登録してください。",
+      "English": "Please register a new administrator."
+    },
+    "AdministratorIDstring": {
+      "Japanese": "* 管理者ID",
+      "English": "Administrator ID"
+    },
+    "Administratornamestring1": {
+      "Japanese": "* 管理者名",
+      "English": "Administrator name"
+    },
+    "emailaddressstring1": {
+      "Japanese": "* メールアドレス",
+      "English": "email address"
+    },
+    "Retypestring": {
+      "Japanese": "* 再入力",
+      "English": "Retype"
+    },
+    "regionstring1": {
+      "Japanese": "地域",
+      "English": "region"
+    },
+    "Lockcontrolstring": {
+      "Japanese": "* ロック制御",
+      "English": "Lock control"
+    },
+    "administrationpermissionsstring": {
+      "Japanese": "特権管理権限を許可",
+      "English": "Allows privileged administration permissions"
+    },
+    "privilegedadministrationstring": {
+      "Japanese": "特権管理権限を許可",
+      "English": "Allows privileged administration permissions"
+    },
+    "setadministratorprivilegesstring": {
+      "Japanese": "指定ユーザの管理者権限を設定してください。",
+      "English": "Please set administrator privileges for the specified user."
+    },
+    "deletingproductkeystring": {
+      "Japanese": "プロダクトキーの登録データ表示および削除を許可",
+      "English": "Allows viewing and deleting product key registration data"
+    },
+    "Dealeraccountstring": {
+      "Japanese": "Dealerアカウントの管理を許可",
+      "English": "Allows you to manage your Dealer account"
+    },
+    "specialusersstring": {
+      "Japanese": "特殊ユーザに対する操作を許可する",
+      "English": "Allow operations for special users"
+    },
+    "SystemDataUserstring": {
+      "Japanese": "System Data User",
+      "English": "System Data User"
+    },
+    "UnlockUserstring": {
+      "Japanese": "Unlock User",
+      "English": "Unlock User"
+    },
+    "SpeedCTOUserstring": {
+      "Japanese": "Speed CTO User",
+      "English": "Speed CTO User"
+    },
+    "PasswordResetUserstring": {
+      "Japanese": "Password Reset User",
+      "English": "Password Reset User"
+    },
+    "Newuserregistrationstring": {
+      "Japanese": "ユーザの新規登録",
+      "English": "New user registration"
+    },
+    "newuseryouwanttocreatestring": {
+      "Japanese": "新規作成するユーザタイプを選択してください。",
+      "English": "Select the type of new user you want to create."
+    },
+    "Usertypestring": {
+      "Japanese": "* ユーザタイプ",
+      "English": "* User type"
+    },
+    "registerandfillstring": {
+      "Japanese": "ユーザを新規に登録してください。\n 下記のすべての項目に入力してください。",
+      "English": "Please register a new user\n.Please fill in all the fields below."
+    },
+    "UseIDstring": {
+      "Japanese": "* ユーザID",
+      "English": "* User ID"
+    },
+    "Usernamestring": {
+      "Japanese": "* ユーザ名",
+      "English": "* Username"
+    },
+    "passwordstring": {
+      "Japanese": "* パスワード",
+      "English": "* password"
+    },
+    "Reenterpasswordstring": {
+      "Japanese": "* パスワード（再入力）",
+      "English": "* Reenter password)"
+    },
+    "Lockcontrol1string": {
+      "Japanese": "* ロック制御",
+      "English": "* Lock control"
+    },
+    "close": {
+      "Japanese": "閉じる",
+      "English": "close"
+    },
+    "updatebtnString": {
+      "Japanese": "更新",
+      "English": "update"
+    },
+    "Selectaction": {
+      "Japanese": "Select action",
+      "English": "Select action"
+    },
+    "LogoutString": {
+      "Japanese": "Logout",
+      "English": "Logout"
+    },
+    "LogoutString1": {
+      "Japanese": "Logout",
+      "English": "Logout"
+    },
+    "allthefieldsString1": {
+      "Japanese": "下記のすべての項目に入力してください。",
+      "English": "Please fill in all the fields below."
+    },
+    "MFPmodelIDs": {
+      "Japanese": "*MFPモデルID",
+      "English": "*MFP model ID"
+    },
+    "MFPserialnumber": {
+      "Japanese": "*MFPシリアル番号",
+      "English": "*MFP serial number"
+    },
+    "MFPOptionID": {
+      "Japanese": "*MFPオプションID",
+      "English": "*MFP Option ID"
+    },
+    "ViewDeleteString": {
+      "Japanese": "表示/削除",
+      "English": "View/Delete"
+    },
+    "ApplicationNumber": {
+      "Japanese": "*アプリケーション番号",
+      "English": "*Application Number"
+    },
+    "search": {
+      "Japanese": "検索",
+      "English": "search"
+    },
+    "reset": {
+      "Japanese": "リセット",
+      "English": "reset"
+    },
+    "BulkissuingofproductkeysString1": {
+      "Japanese": "プロダクトキーの一括発行",
+      "English": "Bulk issuing of product keys"
+    },
+    "ImportString": {
+      "Japanese": "インポート",
+      "English": "import"
+    },
+    "SystemString": {
+      "Japanese": "システム",
+      "English": "System"
+    },
+    "LogDisplayString": {
+      "Japanese": "ログ表示",
+      "English": "Log display"
+    },
+    "allthefieldsString": {
+      "Japanese": "下記の全ての項目に入力してください。",
+      "English": "Please fill in all the fields below."
+    },
+    "regionString": {
+      "Japanese": "*地域：",
+      "English": "*region:"
+    },
+    "StartdateandtimeString": {
+      "Japanese": "*開始日時：",
+      "English": "*Start date and time:"
+    },
+    "EnddateandtimeString": {
+      "Japanese": "*終了日時：",
+      "English": "*End date and time:"
+    },
+    "ReportbuttonString": {
+      "Japanese": "レポート",
+      "English": "Report"
+    },
+    "AdminEmailString": {
+      "Japanese": "管理者メール",
+      "English": "Admin Email"
+    },
+    "EmailallthefieldsString": {
+      "Japanese": "下記の全ての項目に入力してください。",
+      "English": "Please fill in all the fields below."
+    },
+    "AdministratornameString": {
+      "Japanese": "*管理者名",
+      "English": "*Administrator name"
+    },
+    "emailaddressString": {
+      "Japanese": "*メールアドレス",
+      "English": "* email address"
+    },
+    "CcemailaddressString": {
+      "Japanese": "Ccメールアドレス",
+      "English": "Cc email address"
+    },
+    "BccemailaddressString": {
+      "Japanese": "Bccメールアドレス",
+      "English": "Bcc email address"
+    },
+    "UpdateString": {
+      "Japanese": "更新",
+      "English": "update"
+    },
+    "settingString": {
+      "Japanese": "設定",
+      "English": "setting"
+    },
+    "settingallthefieldsString": {
+      "Japanese": "下記の全ての項目に入力してください。",
+      "English": "Please fill in all the fields below."
+    },
+    "MaximumpasswordattemptsString": {
+      "Japanese": "*パスワード最大回数",
+      "English": "*Maximum password attempts"
+    },
+    "NextFeatureIDString": {
+      "Japanese": "*次のFeature ID",
+      "English": "*Next Feature ID"
+    },
+    "BulkdeleteundeliveredkeysString": {
+      "Japanese": "*不達キーの一括削除",
+      "English": "*Bulk delete undelivered keys"
+    },
+    "UpdateString1": {
+      "Japanese": "更新",
+      "English": "update"
+    },
+    "serviceString": {
+      "Japanese": "サービス",
+      "English": "service"
+    },
+    "CurrentservicestatusString": {
+      "Japanese": "現状のサービスステータス",
+      "English": "Current service status"
+    },
+    "UpdateString2": {
+      "Japanese": "更新",
+      "English": "update"
+    },
+    "KeyManagementString": {
+      "Japanese": "キー管理",
+      "English": "Key Management"
+    },
+    "systemMFPModelIDString": {
+      "Japanese": "MFPモデルID",
+      "English": "MFP Model ID"
+    },
+    "systemMFPserialnumberString": {
+      "Japanese": "MFPシリアル番号",
+      "English": "MFP serial number"
+    },
+    "systemMFPOptionIDString": {
+      "Japanese": "MFPオプションID",
+      "English": "MFP Option ID"
+    },
+    "systemApplicationNumberString": {
+      "Japanese": "アプリケーション番号",
+      "English": "Application Number"
+    },
+    "systemSearchString": {
+      "Japanese": "検索",
+      "English": "Search"
+    },
+    "systemResetString": {
+      "Japanese": "リセット",
+      "English": "Reset"
+    },
+    "BulkissuingofproductkeysString": {
+      "Japanese": "プロダクトキーの一括発行",
+      "English": "Bulk issuing of product keys"
+    },
+    "MaintainModelString": {
+      "Japanese": "モデル管理",
+      "English": "Maintain Model"
+    },
+    "ModeloptionsfixString": {
+      "Japanese": "モデル＆オプション",
+      "English": "Modeloptions"
+    },
+    "Maintaionoption": {
+      "Japanese": "オプション管理",
+      "English": "MaintainMFPOption"
+    },
+    "UsageReport": {
+      "Japanese": "レポート",
+      "English": "UsageReport"
+    },
+    "ReportModelandoption": {
+      "Japanese": "製品レポート",
+      "English": "ReportModelandoption"
+    },
+    "ModelID": {
+      "Japanese": "モデルID",
+      "English": "ModelID"
+    },
+    "Seriesname": {
+      "Japanese": "シリーズ名",
+      "English": "Seriesname"
+    },
+    "Modelname": {
+      "Japanese": "モデル名",
+      "English": "Modelname"
+    },
+    "Optionlist": {
+      "Japanese": "オプションリスト",
+      "English": "Optionlist"
+    },
+    "Createbutton": {
+      "Japanese": "新規作成",
+      "English": "Create button"
+    },
+    "Importbutton": {
+      "Japanese": "インポート",
+      "English": "Import button"
+    },
+    "Exportbutton": {
+      "Japanese": "エクスポート",
+      "English": "Export button"
+    },
+    "CreatenewMFPString": {
+      "Japanese": "MFPモデル情報の新規作成",
+      "English": "CreatenewMFPModel Information"
+    },
+    "MFPOptionlist": {
+      "Japanese": "MFPオプションリスト",
+      "English": "MFP Option list"
+    },
+    "CountryControlflag": {
+      "Japanese": "国別表示制御フラグ",
+      "English": "CountryControlflag"
+    },
+    "ModelIDString": {
+      "Japanese": "*モデルID",
+      "English": "ModelID"
+    },
+    "SeriesnameString": {
+      "Japanese": "*シリーズ名",
+      "English": "Seriesname"
+    },
+    "ModelnameString": {
+      "Japanese": "*モデル名",
+      "English": "Modelname"
+    },
+    "getStatusdropdown": {
+      "Japanese": "*ステータス",
+      "English": "Status"
+    },
+    "getStartdate": {
+      "Japanese": "*開始日時",
+      "English": "Startdate"
+    },
+    "getEnddate": {
+      "Japanese": "*終了日時",
+      "English": "End date"
+    },
+    "MFPOption": {
+      "Japanese": "MFP Option",
+      "English": "MFP Option"
+    },
+    "Japan": {
+      "Japanese": "日本",
+      "English": "Japan"
+    },
+    "AllCountries": {
+      "Japanese": "海外（以下の全ての国が発行対象）",
+      "English": "All Countries"
+    },
+    "getCreatenew": {
+      "Japanese": "新規作成",
+      "English": "Create new"
+    },
+    "getCancelbutton": {
+      "Japanese": "キャンセル",
+      "English": "Cancel"
+    },
+    "ImportanewMFPModel": {
+      "Japanese": "新規MFPモデルのインポート",
+      "English": "Import a new MFP Model"
+    },
+    "getCSVfile": {
+      "Japanese": "CSVファイルを指定してください。",
+      "English": "Please Specify a CSV file"
+    },
+    "CSVfile": {
+      "Japanese": "* CSVファイル",
+      "English": "CSV file"
+    },
+    "Import": {
+      "Japanese": "インポート",
+      "English": "Import"
+    },
+    "Cancel": {
+      "Japanese": "キャンセル",
+      "English": "Cancel"
+    },
+    "ExportMFPInformation": {
+      "Japanese": "全MFPモデル情報のエクスポート",
+      "English": "Export MFP information"
+    },
+    "Exportfilename": {
+      "Japanese": "下記のファイル名でエクスポートされます。",
+      "English": "Export MFP information"
+    },
+    "getCSV": {
+      "Japanese": "CSVファイル",
+      "English": "CSV File"
+    },
+    "ExportbuttonString": {
+      "Japanese": "エクスポート",
+      "English": "Export"
+    },
+    "CancelbuttonString": {
+      "Japanese": "キャンセル",
+      "English": "Cancel"
+    },
+    "MFPModeldetail": {
+      "Japanese": "MFPモデルの詳細情報",
+      "English": "MFP Model Detail"
+    },
+    "MFPModelID": {
+      "Japanese": "モデルID",
+      "English": "Model ID"
+    },
+    "detailsString": {
+      "Japanese": "シリーズ名",
+      "English": "Details"
+    },
+    "MFPModelname": {
+      "Japanese": "モデル名",
+      "English": "MFP Model Name"
+    },
+    "StatusString": {
+      "Japanese": "ステータス",
+      "English": "Status"
+    },
+    "StartdateString": {
+      "Japanese": "開始日時",
+      "English": "Start Date"
+    },
+    "EnddateString": {
+      "Japanese": "終了日時",
+      "English": "End Date"
+    },
+    "MFPOptionlistString": {
+      "Japanese": "MFPオプションリスト",
+      "English": "MFP Option List"
+    },
+    "MFPOptionString": {
+      "Japanese": "MFP Option",
+      "English": "MFP Option"
+    },
+    "CountryControlflagString": {
+      "Japanese": "国別表示制御フラグ",
+      "English": "Country control flag"
+    },
+    "JapanString": {
+      "Japanese": "日本",
+      "English": "Japan"
+    },
+    "AllCountriesString": {
+      "Japanese": "海外（以下の全ての国が発行対象）",
+      "English": "Overseas (All the following countries)"
+    },
+    "Changebutton": {
+      "Japanese": "変更",
+      "English": "Change"
+    },
+    "Deletebutton": {
+      "Japanese": "削除",
+      "English": "Delete"
+    },
+    "Closebutton": {
+      "Japanese": "閉じる",
+      "English": "Close"
+    },
+    "DeleteMFPinformation": {
+      "Japanese": "MFPモデル情報の削除",
+      "English": "Delete MFP Model"
+    },
+    "Yesbutton": {
+      "Japanese": "はい",
+      "English": "Yes"
+    },
+    "Nobutton": {
+      "Japanese": "いいえ",
+      "English": "No"
+    },
+    "ChangeMFPinformation": {
+      "Japanese": "MFPモデル情報の変更",
+      "English": "Change MFP Option"
+    },
+    "ModelIDString1": {
+      "Japanese": "モデルID",
+      "English": "Model ID"
+    },
+    "detailsString1": {
+      "Japanese": "*シリーズ名",
+      "English": "Details"
+    },
+    "Modelname1": {
+      "Japanese": "*モデル名",
+      "English": "MFP Model Name"
+    },
+    "Status": {
+      "Japanese": "*ステータス",
+      "English": "Status"
+    },
+    "Startdate1": {
+      "Japanese": "*開始日時",
+      "English": "Start Date"
+    },
+    "Enddate1": {
+      "Japanese": "*終了日時",
+      "English": "End Date"
+    },
+    "MFPlist": {
+      "Japanese": "MFPオプションリスト",
+      "English": "MFP Option List"
+    },
+    "Available": {
+      "Japanese": "Available",
+      "English": "Available"
+    },
+    "MFPOption1": {
+      "Japanese": "MFP Option",
+      "English": "MFP Option"
+    },
+    "Controlflag": {
+      "Japanese": "国別表示制御フラグ",
+      "English": "Country control flag"
+    },
+    "JapanCountry": {
+      "Japanese": "日本",
+      "English": "Japan"
+    },
+    "AllCountry": {
+      "Japanese": "海外（以下の全ての国が発行対象）",
+      "English": "Overseas (All the following countries)"
+    },
+    "Updatebutton": {
+      "Japanese": "更新",
+      "English": "Update"
+    },
+    "CancelbuttonString1": {
+      "Japanese": "キャンセル",
+      "English": "Cancel"
+    },
+    "OptionID": {
+      "Japanese": "オプションID",
+      "English": "Option ID"
+    },
+    "Prefix": {
+      "Japanese": "プレフィックス値",
+      "English": "Prefix"
+    },
+    "Primenumberforcheck": {
+      "Japanese": "チェック用の素数",
+      "English": "Prime Number for check"
+    },
+    "Primenumber": {
+      "Japanese": "算出用素数",
+      "English": "Prime Number"
+    },
+    "Createbutton1": {
+      "Japanese": "新規作成",
+      "English": "Create"
+    },
+    "Importbutton1": {
+      "Japanese": "インポート",
+      "English": "Import"
+    },
+    "Exportbutton1": {
+      "Japanese": "エクスポート",
+      "English": "Export"
+    },
+    "CreatenewMFPOption": {
+      "Japanese": "MFPオプション情報の新規作成",
+      "English": "Create New MFP Option"
+    },
+    "OptionIDString": {
+      "Japanese": "*オプションID",
+      "English": "*Option ID"
+    },
+    "PrefixString": {
+      "Japanese": "プレフィックス値",
+      "English": "Prefix"
+    },
+    "Primenumberforcheck1": {
+      "Japanese": "チェック用の素数",
+      "English": "Prime Number for check"
+    },
+    "Primenumber1": {
+      "Japanese": "算出用素数",
+      "English": "Prime Number"
+    },
+    "OptionNumber": {
+      "Japanese": "*オプション番号",
+      "English": "*Option Number"
+    },
+    "Status1": {
+      "Japanese": "*ステータス",
+      "English": "*Status"
+    },
+    "Startdate2": {
+      "Japanese": "*開始日時",
+      "English": "*Start Date"
+    },
+    "Enddate2": {
+      "Japanese": "*終了日時",
+      "English": "*End Date"
+    },
+    "starUsertype": {
+      "Japanese": "* ユーザタイプ",
+      "English": "* User Type"
+    },
+    "Create": {
+      "Japanese": "新規作成",
+      "English": "Create"
+    },
+    "Cancel1": {
+      "Japanese": "キャンセル",
+      "English": "Cancel"
+    },
+    "ImportMFPOption": {
+      "Japanese": "新規MFPオプションのインポート",
+      "English": "Import MFP Option from CSV"
+    },
+    "Selectfolder": {
+      "Japanese": "CSVファイルを指定してください。",
+      "English": "Import MFP Option from CSV"
+    },
+    "CSVString": {
+      "Japanese": "* CSVファイル",
+      "English": "* CSV file"
+    },
+    "ExportMFPOption": {
+      "Japanese": "全MFPオプション情報のエクスポート",
+      "English": "Export MFP Option to CSV"
+    },
+    "Detailinformation": {
+      "Japanese": "MFPオプションの詳細情報",
+      "English": "Detail information of MFP Option"
+    },
+    "OptionID1":{
+    "Japanese": "オプションID",
+     "English": "Option ID"
+    },
+    "Prefix1":{
+      "Japanese": "プレフィックス値",
+     "English": "Prefix"
+    },
+    "Primenumberforcheck2":{
+     "Japanese": "チェック用の素数",
+     "English": "Prime Number for check"
+    },
+    "Primenumber2":{
+    "Japanese": "算出用素数",
+     "English": "Prime Number"
+    },
+    "Optionnumber1":{
+     "Japanese": "オプション番号",
+     "English": "Option Number"
+    },
+    "Status2":{
+    "Japanese": "ステータス",
+     "English": "Status"
+    },
+    "Startdate3":{
+     "Japanese": "開始日時",
+     "English": "Start Date"
+    },
+   "Enddate3":{
+     "Japanese": "終了日時",
+     "English": "End Date"
+   },
+   
+   "ERgetNewRegUsr":{
+   "Japanese": "ユーザを新規に登録してください。\n下記のすべての項目に入力してください。",
+     "English": "Please register a new user.\n Please fill in all the fields below."
+   },
+   
+   
+   
+   "UsertypString":{
+    "Japanese": "ユーザタイプ",
+     "English": "User Type"
+   },
+   "Changebutton1":{
+    "Japanese": "変更",
+     "English": "Change"
+   },
+   "Closebutton1":{
+   "Japanese": "閉じる",
+     "English": "Close"
+   },
+   "ChangeMFPOption":{
+   "Japanese": "MFPオプション情報の変更",
+     "English": "Change MFP Option"
+   },
+   "CorrectMFPinformation":{
+    "Japanese": "MFPオプション情報を修正してください。",
+     "English": "Correct the MFP option information."
+   },
+   "OptionID2":{
+    "Japanese": "オプションID",
+     "English": "Option ID"
+   },
+   "Prefix2":{
+    "Japanese": "プレフィックス値",
+     "English": "Prefix"
+   },
+   "Primenumberforcheck3":{
+    "Japanese": "チェック用の素数",
+    "English": "Prime Number for check"
+   },
+   "Primenumber3":{
+   "Japanese": "算出用素数",
+     "English": "Prime Number"
+   },
+   "Optionnumber2":{
+     "Japanese": "オプション番号",
+     "English": "Option Number"
+   },
+   "Status3":{
+  "Japanese": "*ステータス",
+     "English": "Status"
+   },
+   "Startdate4":{
+    "Japanese": "*開始日時",
+     "English": "Start Date"
+   },
+   "Enddate4":{
+    "Japanese": "*終了日時",
+     "English": "End Date"
+   },
+   "Usertype1":{
+    "Japanese": "*ユーザタイプ",
+     "English": "User Type"
+   },
+   "UpdatebuttonString":{
+     "Japanese": "更新",
+     "English": "Update"
+   },
+   "Cancelbutton2":{
+      "Japanese": "キャンセル",
+     "English": "Cancel"
+   },
+   "selectdateString":{
+      "Japanese": "期間を指定してください。",
+     "English": "Please select date."
+   },
+   "Startdate5":{
+     "Japanese": "*開始日時：",
+     "English": "*Start Date："
+   },
+   "Enddate5":{
+    "Japanese": "*終了日時：",
+     "English": "*End Date："
+   },
+   "ReportString":{
+     "Japanese": "レポート",
+     "English": "Usage Report"
+   },
+   "date":{
+        "Japanese": "期間：2000/1/1 to 2000/1/1",
+     "English": "Date：2000/1/1 to 2000/1/1"
+   },
+   "Numberofaccesses":{
+    "Japanese": "アクセス件数",
+     "English": "Number of accesses"
+   },
+   "Numberofproductkeyissue":{
+   "Japanese": "プロダクトキー発行件数",
+     "English": "Number of product key issue"
+   },
+   "Inquiries":{
+    "Japanese": "問い合わせ数",
+     "English": "Inquiries"
+   },
+   "Reissue":{
+   "Japanese": "再発行（画面で確認）",
+     "English": "Reissue (confirm on screen)"
+   },
+   "Reissueenquirybyemail":{
+    "Japanese": "再発行（メールによる問い合わせ）",
+     "English": "Reissue (inquiry by email)"
+   },
+   "Inquiryaboutissueerror":{
+     "Japanese": "発行エラーの問い合わせ",
+     "English": "Inquiry about issue error"
+   },
+   "Inquiryaboutusage":{
+   "Japanese": "使用方法の問い合わせ",
+     "English": "Inquiries about usage"
+   },
+   "Bugfixingrequest":{
+    "Japanese": "不具合修正依頼",
+     "English": "Bug fixing request"
+   },
+   "Otherenquiries":{
+   "Japanese": "その他問い合わせ",
+     "English": "Other Inquires"
+   },
+   "ExprorttoCSVbutton":{
+   "Japanese": "CSV出力",
+     "English": "Export to CSV"
+   },
+   "Exprortreport":{
+     "Japanese": "レポートのエクスポート",
+     "English": "Export Report"
+   },
+   "Exprortbutton":{
+     "Japanese": "エクスポート",
+     "English": "Export"
+   },
+   "Cancelbutton3":{
+   "Japanese": "キャンセル",
+     "English": "Cancel"
+   },
+   "Cancelbutton4":{
+    "Japanese": "閉じる",
+     "English": "Close"
+   },
+   "pleaseselectdate":{
+   "Japanese": "期間を指定してください。",
+     "English": "Please select date."
+   },
+   
+   "region1":{
+    "Japanese": "*地域：",
+     "English": "*Region："
+   },
+   "Startdate6":{
+   "Japanese": "*開始日時：",
+     "English": "*Start Date："
+   },
+   "Enddate6":{
+    "Japanese": "*終了日時：",
+     "English": "*End Date："
+   },
+   "Usagebutton":{
+     "Japanese": "レポート",
+     "English": "Usage Report"
+   },
+   "ReportofissuerMFPModelandMFPOption":{
+     "Japanese": "MFPモデルとオプションの発行状況",
+     "English": "Report of issuer MFP Model and MFP Option"
+   },
+   "Index":{
+     "Japanese": "Index",
+     "English": "Index"
+   },
+   "Modelorseries":{
+    "Japanese": "Model/Series",
+     "English": "Model/Series"
+   },
+   "Exprortbutton2":{
+    "Japanese": "CSV出力",
+     "English": "exporttoCSV"
+   }
+  }
+}

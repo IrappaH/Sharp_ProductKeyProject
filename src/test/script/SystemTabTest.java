@@ -20,13 +20,13 @@ import pages.LoginPage;
 import pages.SystemPage;
 import pages.UserManagementPage;
 import tests.InitialTestSetup;
+import util.CSPErrorDetection;
 
 public class SystemTabTest extends InitialTestSetup {
-	HomePage homePage = null;
-	SystemPage sysPage = null;
-	String projectPath = System.getProperty("user.dir");
-	
+	private HomePage homePage = null;
 	private SoftAssert softassert = null;
+	private CSPErrorDetection cspError = null;
+	private SystemPage sysPage = null;
 	
 	@BeforeClass(alwaysRun = true)
 	public void login(ITestContext context) throws Exception {
@@ -36,16 +36,26 @@ public class SystemTabTest extends InitialTestSetup {
 		LoginPage loginPage = goToLoginPage();
 		loginPage.userNameTxtbox().sendKeys(getConfiguredUser());		
 		loginPage.passwordTxtbox().sendKeys(getConfiguredPassword());
-		homePage = loginPage.homePage();
-		homePage.getSystemTab().click();
-		sysPage = new SystemPage(getDriver());	
+		homePage = loginPage.homePage();		
+		homePage.getSystemMenu().click();
+		
 		
 	}
 
-	@Test(priority = 2, groups = { "StringVerification", "UI" })
-	public void VerifyLogDisplayStringIsDisplayed() throws Exception {
+	@Test(priority = 1, groups = { "StringVerification", "UI" })
+	public void verifyLogDisplayStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that LogDisplay string is displayed");
 		softassert = new SoftAssert();
+		sysPage = new SystemPage(getDriver());	
+		boolean detectCSPError = CSPErrorDetection.detectCSPError(getDriver());
+		if (detectCSPError == true) {
+			test.log(LogStatus.FAIL, "The CSP is detected... : " + detectCSPError);
+		} else {
+			test.log(LogStatus.PASS, "No CSP found....: ");
+		}
+		String usermngString = homePage.getUsermanagementMenu().getText();
+		softassert.assertEquals(usermngString, getLocalizedMessage("UsermangString"));
+
 		UIControl LogDisplayString = sysPage.getLogDisplayString();		
 		softassert.assertEquals(LogDisplayString.getText(), getLocalizedMessage("LogDisplayString"));
 		if(LogDisplayString.getText().equals(getLocalizedMessage("LogDisplayString"))) {
@@ -57,7 +67,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 3, groups = { "StringVerification", "UI" })
-	public void VerifyallthefieldsStringIsDisplayed() throws Exception {
+	public void verifyallthefieldsStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that allthefields string is displayed");
 		softassert = new SoftAssert();
 		UIControl allthefieldsString = sysPage.getallthefieldsString();		
@@ -71,7 +81,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 4, groups = { "StringVerification", "UI" })
-	public void VerifyregionStringIsDisplayed() throws Exception {
+	public void verifyregionStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that region string is displayed");
 		softassert = new SoftAssert();
 		UIControl regionString = sysPage.getregionString();		
@@ -85,7 +95,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 5, groups = { "StringVerification", "UI" })
-	public void VerifyStartdateandtimeStringIsDisplayed() throws Exception {
+	public void verifyStartdateandtimeStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Startdateandtime string is displayed");
 		softassert = new SoftAssert();
 		UIControl StartdateandtimeString = sysPage.getStartdateandtimeString();		
@@ -99,7 +109,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 6, groups = { "StringVerification", "UI" })
-	public void VerifyEnddateandtimeStringIsDisplayed() throws Exception {
+	public void verifyEnddateandtimeStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Enddateandtime string is displayed");
 		softassert = new SoftAssert();
 		UIControl EnddateandtimeString = sysPage.getEnddateandtimeString();		
@@ -113,7 +123,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 6, groups = { "StringVerification", "UI" })
-	public void VerifyReportbuttonStringIsDisplayed() throws Exception {
+	public void verifyReportbuttonStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Reportbutton string is displayed");
 		softassert = new SoftAssert();
 		UIControl ReportbuttonString = sysPage.getReportbuttonString();		
@@ -128,7 +138,7 @@ public class SystemTabTest extends InitialTestSetup {
 	}
 	
 	@Test(priority = 7, groups = { "StringVerification", "UI" })
-	public void VerifyAdminEmailStringIsDisplayed() throws Exception {
+	public void verifyAdminEmailStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that AdminEmail string is displayed");
 		softassert = new SoftAssert();
 		UIControl AdminEmailString = sysPage.getAdminEmailString();		
@@ -143,7 +153,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 8, groups = { "StringVerification", "UI" })
-	public void VerifyEmailEmailallthefieldsStringStringIsDisplayed() throws Exception {
+	public void verifyEmailEmailallthefieldsStringStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Emailallthefields string is displayed");
 		softassert = new SoftAssert();
 		UIControl EmailallthefieldsString = sysPage.getEmailallthefieldsString();		
@@ -157,7 +167,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 9, groups = { "StringVerification", "UI" })
-	public void VerifyAdministratornameStringIsDisplayed() throws Exception {
+	public void verifyAdministratornameStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Administratorname string is displayed");
 		softassert = new SoftAssert();
 		UIControl AdministratornameString = sysPage.getAdministratornameString();		
@@ -171,7 +181,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 10, groups = { "StringVerification", "UI" })
-	public void VerifyemailaddressStringIsDisplayed() throws Exception {
+	public void verifyemailaddressStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that emailaddress string is displayed");
 		softassert = new SoftAssert();
 		UIControl emailaddressString = sysPage.getemailaddressString();		
@@ -185,7 +195,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 11, groups = { "StringVerification", "UI" })
-	public void VerifyCcemailaddressStringIsDisplayed() throws Exception {
+	public void verifyCcemailaddressStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Ccemailaddress string is displayed");
 		softassert = new SoftAssert();
 		UIControl CcemailaddressString = sysPage.getCcemailaddressString();		
@@ -199,7 +209,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 12, groups = { "StringVerification", "UI" })
-	public void VerifyBccemailaddressStringIsDisplayed() throws Exception {
+	public void verifyBccemailaddressStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Bccemailaddress string is displayed");
 		softassert = new SoftAssert();
 		UIControl BccemailaddressString = sysPage.getBccemailaddressString();		
@@ -213,7 +223,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 13, groups = { "StringVerification", "UI" })
-	public void VerifyUpdateStringIsDisplayed() throws Exception {
+	public void verifyUpdateStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Update string is displayed");
 		softassert = new SoftAssert();
 		UIControl UpdateString = sysPage.getUpdateString();		
@@ -229,7 +239,7 @@ public class SystemTabTest extends InitialTestSetup {
 	
 	
 	@Test(priority = 14, groups = { "StringVerification", "UI" })
-	public void VerifysettingStringIsDisplayed() throws Exception {
+	public void verifysettingStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that setting string is displayed");
 		softassert = new SoftAssert();
 		UIControl settingString = sysPage.getsettingString();		
@@ -245,7 +255,7 @@ public class SystemTabTest extends InitialTestSetup {
 	}
 	
 	@Test(priority = 15, groups = { "StringVerification", "UI" })
-	public void VerifysettingallthefieldsStringIsDisplayed() throws Exception {
+	public void verifysettingallthefieldsStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that settingallthefields string is displayed");
 		softassert = new SoftAssert();
 		UIControl settingallthefieldsString = sysPage.getsettingallthefieldsString();		
@@ -259,7 +269,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 16, groups = { "StringVerification", "UI" })
-	public void VerifyMaximumpasswordattemptsStringIsDisplayed() throws Exception {
+	public void verifyMaximumpasswordattemptsStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Maximumpasswordattempts string is displayed");
 		softassert = new SoftAssert();
 		UIControl MaximumpasswordattemptsString = sysPage.getMaximumpasswordattemptsString();		
@@ -273,7 +283,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 17, groups = { "StringVerification", "UI" })
-	public void VerifyNextFeatureIDStringIsDisplayed() throws Exception {
+	public void verifyNextFeatureIDStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that NextFeatureID string is displayed");
 		softassert = new SoftAssert();
 		UIControl NextFeatureIDString = sysPage.getNextFeatureIDString();		
@@ -287,7 +297,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 18, groups = { "StringVerification", "UI" })
-	public void VerifyBulkdeleteundeliveredkeysStringIsDisplayed() throws Exception {
+	public void verifyBulkdeleteundeliveredkeysStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Bulkdeleteundeliveredkeys string is displayed");
 		softassert = new SoftAssert();
 		UIControl BulkdeleteundeliveredkeysString = sysPage.getBulkdeleteundeliveredkeysString();		
@@ -301,7 +311,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 19, groups = { "StringVerification", "UI" })
-	public void VerifyUpdateString1IsDisplayed() throws Exception {
+	public void verifyUpdateString1IsDisplayed() throws Exception {
 		setTestDesc("Verify that Update string is displayed");
 		softassert = new SoftAssert();
 		UIControl UpdateString1 = sysPage.getUpdateString1();		
@@ -315,7 +325,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 20, groups = { "StringVerification", "UI" })
-	public void VerifyserviceStringIsDisplayed() throws Exception {
+	public void verifyserviceStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that service string is displayed");
 		softassert = new SoftAssert();
 		UIControl serviceString = sysPage.getserviceString();		
@@ -330,7 +340,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 21, groups = { "StringVerification", "UI" })
-	public void VerifyCurrentservicestatusStringIsDisplayed() throws Exception {
+	public void verifyCurrentservicestatusStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Current service status string is displayed");
 		softassert = new SoftAssert();
 		UIControl CurrentservicestatusString = sysPage.getCurrentservicestatusString();		
@@ -344,7 +354,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 22, groups = { "StringVerification", "UI" })
-	public void VerifyUpdateString2IsDisplayed() throws Exception {
+	public void verifyUpdateString2IsDisplayed() throws Exception {
 		setTestDesc("Verify that Update string is displayed");
 		softassert = new SoftAssert();
 		UIControl UpdateString2 = sysPage.getUpdateString2();		
@@ -359,7 +369,7 @@ public class SystemTabTest extends InitialTestSetup {
 	}
 	
 	@Test(priority = 23, groups = { "StringVerification", "UI" })
-	public void VerifyKeyManagementStringIsDisplayed() throws Exception {
+	public void verifyKeyManagementStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that KeyManagement string is displayed");
 		softassert = new SoftAssert();
 		UIControl KeyManagementString = sysPage.getKeyManagementString();		
@@ -374,7 +384,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 24, groups = { "StringVerification", "UI" })
-	public void VerifysystemMFPModelIDStringIsDisplayed() throws Exception {
+	public void verifysystemMFPModelIDStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemMFPModelID string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemMFPModelIDString = sysPage.getsystemMFPModelIDString();		
@@ -388,7 +398,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 25, groups = { "StringVerification", "UI" })
-	public void VerifysystemMFPserialnumberStringIsDisplayed() throws Exception {
+	public void verifysystemMFPserialnumberStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemMFPserialnumber string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemMFPserialnumberString = sysPage.getsystemMFPserialnumberString();		
@@ -402,7 +412,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 26, groups = { "StringVerification", "UI" })
-	public void VerifysystemMFPOptionIDStringIsDisplayed() throws Exception {
+	public void verifysystemMFPOptionIDStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemMFPOptionID string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemMFPOptionIDString = sysPage.getsystemMFPOptionIDString();		
@@ -416,7 +426,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 27, groups = { "StringVerification", "UI" })
-	public void VerifysystemApplicationNumberStringIsDisplayed() throws Exception {
+	public void verifysystemApplicationNumberStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemApplicationNumber string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemApplicationNumberString = sysPage.getsystemApplicationNumberString();		
@@ -430,7 +440,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 28, groups = { "StringVerification", "UI" })
-	public void VerifysystemSearchStringIsDisplayed() throws Exception {
+	public void verifysystemSearchStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemSearch string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemSearchString = sysPage.getsystemSearchString();		
@@ -444,7 +454,7 @@ public class SystemTabTest extends InitialTestSetup {
 		softassert.assertAll();
 	}
 	@Test(priority = 29, groups = { "StringVerification", "UI" })
-	public void VerifysystemResetStringIsDisplayed() throws Exception {
+	public void verifysystemResetStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that systemReset string is displayed");
 		softassert = new SoftAssert();
 		UIControl systemResetString = sysPage.getsystemResetString();		

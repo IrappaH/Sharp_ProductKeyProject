@@ -1,0 +1,347 @@
+2026-04-23 10:51:16,227 [main]  INFO BaseTest:63 - Application started
+2026-04-23 10:51:16,229 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 10:51:16,229 [main]  INFO BaseTest:63 - Application started
+2026-04-23 10:51:16,229 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 10:51:22,224 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login
+2026-04-23 10:55:28,074 [main]  INFO ModelAndOptionTest:62 - The Modeloptions menu's string is : モデル＆オプション
+2026-04-23 10:55:28,074 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:30,508 [main]  INFO ModelAndOptionTest:80 - The ModeloptionsfixString  is : モデル＆オプション
+2026-04-23 10:55:30,512 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:31,665 [main]  INFO ModelAndOptionTest:95 - The MaintainModel string is : モデル管理
+2026-04-23 10:55:31,666 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:32,844 [main]  INFO ModelAndOptionTest:110 - The MaintainModel string is : オプション管理
+2026-04-23 10:55:32,851 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:34,014 [main]  INFO ModelAndOptionTest:125 - The UsageReport string is : レポート
+2026-04-23 10:55:34,015 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:35,151 [main]  INFO ModelAndOptionTest:142 - The ReportModelandoption string is : 製品レポート
+2026-04-23 10:55:35,152 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:36,301 [main]  INFO ModelAndOptionTest:157 - The ModelID string is : モデルID
+2026-04-23 10:55:36,303 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:37,454 [main]  INFO ModelAndOptionTest:172 - The Seriesname string is : シリーズ名
+2026-04-23 10:55:37,455 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:38,580 [main]  INFO ModelAndOptionTest:187 - The Modelname string is : モデル名
+2026-04-23 10:55:38,581 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:39,747 [main]  INFO ModelAndOptionTest:202 - The Optionlist string is : オプションリスト
+2026-04-23 10:55:39,748 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:40,901 [main]  INFO ModelAndOptionTest:217 - The Createbutton string is : 新規作成
+2026-04-23 10:55:40,901 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:42,035 [main]  INFO ModelAndOptionTest:232 - The Importbutton string is : インポート
+2026-04-23 10:55:42,035 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:43,153 [main]  INFO ModelAndOptionTest:247 - The Exportbutton string is : エクスポート
+2026-04-23 10:55:43,153 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:46,675 [main]  INFO ModelAndOptionTest:263 - The CreatenewMFPString string is : MFPモデル情報の新規作成
+2026-04-23 10:55:46,677 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:47,876 [main]  INFO ModelAndOptionTest:278 - The MFPOptionlist string is : MFPオプションリスト
+2026-04-23 10:55:47,876 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:49,050 [main]  INFO ModelAndOptionTest:293 - The CountryControlflag string is : 国別表示制御フラグ
+2026-04-23 10:55:49,051 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:50,202 [main]  INFO ModelAndOptionTest:308 - The ModelID string is : *モデルID
+2026-04-23 10:55:50,203 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:51,377 [main]  INFO ModelAndOptionTest:323 - The Seriesname string is : *シリーズ名
+2026-04-23 10:55:51,380 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:52,516 [main]  INFO ModelAndOptionTest:338 - The Modelname string is : *モデル名
+2026-04-23 10:55:52,518 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:53,691 [main]  INFO ModelAndOptionTest:353 - The Statusdropdown string is : *ステータス
+2026-04-23 10:55:53,693 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:54,867 [main]  INFO ModelAndOptionTest:368 - The Startdate string is : *開始日時
+2026-04-23 10:55:54,867 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:56,060 [main]  INFO ModelAndOptionTest:383 - The Startdate string is : *終了日時
+2026-04-23 10:55:56,062 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:57,206 [main]  INFO ModelAndOptionTest:398 - The MFPOption String is : MFP Option
+2026-04-23 10:55:57,207 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:58,392 [main]  INFO ModelAndOptionTest:413 - The Japancopuntry String is : 日本
+2026-04-23 10:55:58,393 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:55:59,533 [main]  INFO ModelAndOptionTest:428 - The AllCountries String is : 海外（以下の全ての国が発行対象）
+2026-04-23 10:55:59,535 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:00,680 [main]  INFO ModelAndOptionTest:443 - The Createnew String is : 新規作成
+2026-04-23 10:56:00,683 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:01,811 [main]  INFO ModelAndOptionTest:458 - The Cancelbutton String is : キャンセル
+2026-04-23 10:56:05,005 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:08,300 [main]  INFO ModelAndOptionTest:475 - The ImportanewMFPModel String is : 新規MFPモデルのインポート
+2026-04-23 10:56:08,300 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:09,441 [main]  INFO ModelAndOptionTest:490 - The PleasespecifyaCSVfile String is : CSVファイルを指定してください。
+2026-04-23 10:56:09,441 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:10,634 [main]  INFO ModelAndOptionTest:505 - The CSVfile String is : * CSVファイル
+2026-04-23 10:56:10,634 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:11,789 [main]  INFO ModelAndOptionTest:520 - The Importbutton String is : インポート
+2026-04-23 10:56:11,789 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:12,939 [main]  INFO ModelAndOptionTest:535 - The Cancelbutton String is : キャンセル
+2026-04-23 10:56:16,110 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:18,371 [main]  INFO ModelAndOptionTest:553 - The ExportMFPInformation String is : 全MFPモデル情報のエクスポート
+2026-04-23 10:56:19,487 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:21,718 [main]  INFO ModelAndOptionTest:571 - The Exportfilename String is : 下記のファイル名でエクスポートされます。
+2026-04-23 10:56:22,846 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:23,992 [main]  INFO ModelAndOptionTest:609 - The Exportbutton String is : エクスポート
+2026-04-23 10:56:23,992 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:26,267 [main]  INFO ModelAndOptionTest:627 - The Exportbutton String is : キャンセル
+2026-04-23 10:56:27,366 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:31,297 [main]  INFO ModelAndOptionTest:645 - The MFPModeldetail String is : MFPモデルの詳細情報
+2026-04-23 10:56:31,297 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:32,422 [main]  INFO ModelAndOptionTest:660 - The MFPModelID String is : モデルID
+2026-04-23 10:56:32,422 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:33,554 [main]  INFO ModelAndOptionTest:675 - The details  String is : シリーズ名
+2026-04-23 10:56:33,554 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:34,700 [main]  INFO ModelAndOptionTest:690 - The MFPModelname String is : モデル名
+2026-04-23 10:56:34,713 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:35,877 [main]  INFO ModelAndOptionTest:705 - The Status String is : ステータス
+2026-04-23 10:56:35,877 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:37,009 [main]  INFO ModelAndOptionTest:720 - The Startdate String is : 開始日時
+2026-04-23 10:56:37,009 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:38,141 [main]  INFO ModelAndOptionTest:735 - The Enddate String is : 終了日時
+2026-04-23 10:56:38,141 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:39,321 [main]  INFO ModelAndOptionTest:750 - The MFPOptionlist String is : MFPオプションリスト
+2026-04-23 10:56:39,321 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:40,472 [main]  INFO ModelAndOptionTest:765 - The MFPOption String is : MFP Option
+2026-04-23 10:56:40,474 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:41,603 [main]  INFO ModelAndOptionTest:781 - The CountryControlflag String is : 国別表示制御フラグ
+2026-04-23 10:56:41,603 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:42,762 [main]  INFO ModelAndOptionTest:796 - The Japan Stringis : 日本
+2026-04-23 10:56:42,762 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:43,909 [main]  INFO ModelAndOptionTest:811 - The AllCountries String is : 海外（以下の全ての国が発行対象）
+2026-04-23 10:56:43,909 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:45,043 [main]  INFO ModelAndOptionTest:826 - The Changebutton String is : 変更
+2026-04-23 10:56:45,043 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:46,256 [main]  INFO ModelAndOptionTest:841 - The Deletebutton String is : 削除
+2026-04-23 10:56:46,256 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:47,437 [main]  INFO ModelAndOptionTest:856 - The Closebutton String is : 閉じる
+2026-04-23 10:56:47,437 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:50,972 [main]  INFO ModelAndOptionTest:873 - The DeleteMFPinformation String is : MFPモデル情報の削除
+2026-04-23 10:56:50,972 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:52,128 [main]  INFO ModelAndOptionTest:888 - The Yesbutton String is : はい
+2026-04-23 10:56:52,128 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:56:53,280 [main]  INFO ModelAndOptionTest:903 - The Nobutton String is : いいえ
+2026-04-23 10:56:55,984 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:05,296 [main]  INFO ModelAndOptionTest:921 - The ChangeMFPinformation String is : MFPモデル情報の変更
+2026-04-23 10:57:05,296 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:06,459 [main]  INFO ModelAndOptionTest:936 - The ModelIDString1 String is : モデルID
+2026-04-23 10:57:06,459 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:07,613 [main]  INFO ModelAndOptionTest:951 - The detailsString1 is : *シリーズ名
+2026-04-23 10:57:07,613 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:08,777 [main]  INFO ModelAndOptionTest:966 - The Modelname is : *モデル名
+2026-04-23 10:57:08,777 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:09,939 [main]  INFO ModelAndOptionTest:981 - The Statusis : *ステータス
+2026-04-23 10:57:09,939 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:11,070 [main]  INFO ModelAndOptionTest:996 - The Startdate is : *開始日時
+2026-04-23 10:57:11,070 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:12,220 [main]  INFO ModelAndOptionTest:1011 - The Enddate is : *終了日時
+2026-04-23 10:57:12,220 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:13,365 [main]  INFO ModelAndOptionTest:1026 - The MFPlist is : MFPオプションリスト
+2026-04-23 10:57:13,365 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:14,513 [main]  INFO ModelAndOptionTest:1041 - The Available is : Available
+2026-04-23 10:57:14,529 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:15,660 [main]  INFO ModelAndOptionTest:1056 - The MFPOption1 is : MFP Option
+2026-04-23 10:57:15,676 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:16,809 [main]  INFO ModelAndOptionTest:1071 - The Controlflag is : 国別表示制御フラグ
+2026-04-23 10:57:16,809 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:17,941 [main]  INFO ModelAndOptionTest:1086 - The JapanCountry is : 日本
+2026-04-23 10:57:17,941 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:19,075 [main]  INFO ModelAndOptionTest:1101 - The AllCountry is : 海外（以下の全ての国が発行対象）
+2026-04-23 10:57:19,075 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:20,239 [main]  INFO ModelAndOptionTest:1116 - The Updatebutton is : 更新
+2026-04-23 10:57:20,239 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:21,402 [main]  INFO ModelAndOptionTest:1132 - The CancelbuttonString is : キャンセル
+2026-04-23 10:57:26,694 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:30,106 [main]  INFO ModelAndOptionTest:1151 - The OptionID String is : オプションID
+2026-04-23 10:57:30,106 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:31,299 [main]  INFO ModelAndOptionTest:1166 - The Prefix String is : プレフィックス値
+2026-04-23 10:57:31,299 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:32,460 [main]  INFO ModelAndOptionTest:1181 - The Primenumberforcheck String is : チェック用の素数
+2026-04-23 10:57:32,460 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:33,609 [main]  INFO ModelAndOptionTest:1196 - The Primenumber String is : 算出用素数
+2026-04-23 10:57:33,609 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:34,772 [main]  INFO ModelAndOptionTest:1211 - The Createbutton1 String is : 新規作成
+2026-04-23 10:57:34,772 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:35,937 [main]  INFO ModelAndOptionTest:1226 - The Importbutton1 String is : インポート
+2026-04-23 10:57:35,951 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:37,114 [main]  INFO ModelAndOptionTest:1241 - The Exportbutton1 String is : エクスポート
+2026-04-23 10:57:37,114 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:40,480 [main]  INFO ModelAndOptionTest:1257 - The CreatenewMFPOption String is : MFPオプション情報の新規作成
+2026-04-23 10:57:40,480 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:41,629 [main]  INFO ModelAndOptionTest:1272 - The OptionID String is : *オプションID
+2026-04-23 10:57:41,629 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:42,816 [main]  INFO ModelAndOptionTest:1287 - The Prefix String is : プレフィックス値
+2026-04-23 10:57:42,816 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:43,949 [main]  INFO ModelAndOptionTest:1302 - The Primenumberforcheck String is : チェック用の素数
+2026-04-23 10:57:43,960 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:45,114 [main]  INFO ModelAndOptionTest:1317 - The Primenumber String is : 算出用素数
+2026-04-23 10:57:45,114 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:46,265 [main]  INFO ModelAndOptionTest:1332 - The OptionNumber String is : *オプション番号
+2026-04-23 10:57:46,265 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:47,438 [main]  INFO ModelAndOptionTest:1347 - The Status String is : *ステータス
+2026-04-23 10:57:47,438 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:48,600 [main]  INFO ModelAndOptionTest:1362 - The Startdate String is : *開始日時
+2026-04-23 10:57:48,600 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:49,771 [main]  INFO ModelAndOptionTest:1377 - The Enddate string is : *終了日時
+2026-04-23 10:57:49,775 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:50,909 [main]  INFO ModelAndOptionTest:1392 - The Usertype string is : *ユーザタイプ
+2026-04-23 10:57:50,909 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:52,064 [main]  INFO ModelAndOptionTest:1407 - The Create string is : 新規作成
+2026-04-23 10:57:52,064 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:53,218 [main]  INFO ModelAndOptionTest:1422 - The Cancel1 string is : キャンセル
+2026-04-23 10:57:55,637 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:57:58,905 [main]  INFO ModelAndOptionTest:1439 - The ImportMFPOption string is : 新規MFPオプションのインポート
+2026-04-23 10:57:58,905 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:00,085 [main]  INFO ModelAndOptionTest:1454 - The Selectfolder string is : CSVファイルを指定してください。
+2026-04-23 10:58:00,085 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:01,262 [main]  INFO ModelAndOptionTest:1469 - The CSV String is : * CSVファイル
+2026-04-23 10:58:01,262 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:02,417 [main]  INFO ModelAndOptionTest:1484 - The ImportString is : インポート
+2026-04-23 10:58:02,417 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:03,564 [main]  INFO ModelAndOptionTest:1499 - The Cancelbutton1 String  is : キャンセル
+2026-04-23 10:58:13,909 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:16,155 [main]  INFO ModelAndOptionTest:1516 - The ExportMFPOption String is : 全MFPオプション情報のエクスポート
+2026-04-23 10:58:16,155 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:17,288 [main]  INFO ModelAndOptionTest:1532 - The ExportbuttonString is : エクスポート
+2026-04-23 10:58:17,288 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:18,453 [main]  INFO ModelAndOptionTest:1547 - The CancelbuttonString is : キャンセル
+2026-04-23 10:58:19,618 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:23,447 [main]  INFO ModelAndOptionTest:1564 - The DetailinformationString is : MFPオプションの詳細情報
+2026-04-23 10:58:23,447 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:24,601 [main]  INFO ModelAndOptionTest:1579 - The OptionID1String is : オプションID
+2026-04-23 10:58:24,601 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:25,739 [main]  INFO ModelAndOptionTest:1594 - The Prefix1String is : プレフィックス値
+2026-04-23 10:58:25,740 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:26,865 [main]  INFO ModelAndOptionTest:1610 - The Primenumberforcheck2 String is : チェック用の素数
+2026-04-23 10:58:26,865 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:27,993 [main]  INFO ModelAndOptionTest:1625 - The Primenumber2 String is : 算出用素数
+2026-04-23 10:58:27,993 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:29,157 [main]  INFO ModelAndOptionTest:1640 - The Optionnumber1 String is : オプション番号
+2026-04-23 10:58:29,157 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:30,288 [main]  INFO ModelAndOptionTest:1655 - The Status2 String is : ステータス
+2026-04-23 10:58:30,288 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:31,452 [main]  INFO ModelAndOptionTest:1670 - The Startdate3 String is : 開始日時
+2026-04-23 10:58:31,452 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:32,583 [main]  INFO ModelAndOptionTest:1685 - The Enddate3 String is : 終了日時
+2026-04-23 10:58:32,583 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:33,746 [main]  INFO ModelAndOptionTest:1700 - The UsertypeString String is : ユーザタイプ
+2026-04-23 10:58:33,746 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:34,879 [main]  INFO ModelAndOptionTest:1715 - The Changebutton1String String is : 変更
+2026-04-23 10:58:34,879 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:36,011 [main]  INFO ModelAndOptionTest:1730 - The Closebutton1String String is : 閉じる
+2026-04-23 10:58:38,554 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:39,680 [main]  INFO ModelAndOptionTest:1746 - The ChangeMFPOptionString String is : MFPオプション情報の変更
+2026-04-23 10:58:39,680 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:40,843 [main]  INFO ModelAndOptionTest:1762 - The CorrectMFPinformationString String is : MFPオプション情報を修正してください。
+2026-04-23 10:58:40,843 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:41,996 [main]  INFO ModelAndOptionTest:1777 - The OptionID2String String is : オプションID
+2026-04-23 10:58:41,996 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:43,158 [main]  INFO ModelAndOptionTest:1792 - The Prefix2String String is : プレフィックス値
+2026-04-23 10:58:43,158 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:44,306 [main]  INFO ModelAndOptionTest:1808 - The Primenumberforcheck3String String is : チェック用の素数
+2026-04-23 10:58:44,322 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:45,452 [main]  INFO ModelAndOptionTest:1823 - The Primenumber3String String is : 算出用素数
+2026-04-23 10:58:45,452 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:46,600 [main]  INFO ModelAndOptionTest:1838 - The Optionnumber2String String is : オプション番号
+2026-04-23 10:58:46,616 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:47,747 [main]  INFO ModelAndOptionTest:1853 - The Status3String String is : *ステータス
+2026-04-23 10:58:47,747 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:48,926 [main]  INFO ModelAndOptionTest:1868 - The Startdate4String String is : *開始日時
+2026-04-23 10:58:48,926 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:50,103 [main]  INFO ModelAndOptionTest:1883 - The Enddate4String String is : *終了日時
+2026-04-23 10:58:50,103 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:51,250 [main]  INFO ModelAndOptionTest:1898 - The Usertype1String String is : *ユーザタイプ
+2026-04-23 10:58:51,250 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:52,380 [main]  INFO ModelAndOptionTest:1914 - The UpdatebuttonString String is : 更新
+2026-04-23 10:58:52,380 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:53,511 [main]  INFO ModelAndOptionTest:1929 - The Cancelbutton2String String is : キャンセル
+2026-04-23 10:58:55,784 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:58:59,060 [main]  INFO ModelAndOptionTest:1946 - The selectdateString String is : 期間を指定してください。
+2026-04-23 10:58:59,060 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:00,197 [main]  INFO ModelAndOptionTest:1961 - The StartdateString String is : *開始日時：
+2026-04-23 10:59:00,198 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:01,332 [main]  INFO ModelAndOptionTest:1976 - The EnddateString String is : *終了日時：
+2026-04-23 10:59:01,333 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:02,512 [main]  INFO ModelAndOptionTest:1991 - The ReportStringString  is : レポート
+2026-04-23 10:59:04,067 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:05,865 [main]  INFO ModelAndOptionTest:2007 - The dateString  is : 期間：2000/1/1 to 2000/1/1
+2026-04-23 10:59:05,866 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:06,997 [main]  INFO ModelAndOptionTest:2022 - The NumberofaccessesString  is : アクセス件数
+2026-04-23 10:59:06,999 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:08,133 [main]  INFO ModelAndOptionTest:2039 - The NumberofproductkeyissueString  is : プロダクトキー発行件数
+2026-04-23 10:59:08,134 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:09,259 [main]  INFO ModelAndOptionTest:2054 - The InquiriesString  is : 問い合わせ数
+2026-04-23 10:59:09,260 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:10,387 [main]  INFO ModelAndOptionTest:2069 - The ReissueString  is : 再発行（画面で確認）
+2026-04-23 10:59:10,389 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:11,516 [main]  INFO ModelAndOptionTest:2085 - The ReissueenquirybyemailString  is : 再発行（メールによる問い合わせ）
+2026-04-23 10:59:11,517 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:12,658 [main]  INFO ModelAndOptionTest:2101 - The InquiryaboutissueerrorString  is : 発行エラーの問い合わせ
+2026-04-23 10:59:12,658 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:13,806 [main]  INFO ModelAndOptionTest:2116 - The InquiryaboutusageString  is : 使用方法の問い合わせ
+2026-04-23 10:59:13,806 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:14,951 [main]  INFO ModelAndOptionTest:2131 - The BugfixingrequestString  is : 不具合修正依頼
+2026-04-23 10:59:14,951 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:16,083 [main]  INFO ModelAndOptionTest:2146 - The OtherenquiriesString  is : その他問い合わせ
+2026-04-23 10:59:16,083 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:17,251 [main]  INFO ModelAndOptionTest:2161 - The ExprorttoCSVbuttonString  is : CSV出力
+2026-04-23 10:59:18,364 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:19,486 [main]  INFO ModelAndOptionTest:2177 - The ExprortreportString  is : レポートのエクスポート
+2026-04-23 10:59:19,487 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:20,595 [main]  INFO ModelAndOptionTest:2192 - The ExprortbuttonString  is : エクスポート
+2026-04-23 10:59:20,596 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:21,710 [main]  INFO ModelAndOptionTest:2207 - The CancelbuttonString  is : キャンセル
+2026-04-23 10:59:22,826 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:23,963 [main]  INFO ModelAndOptionTest:2223 - The CancelbuttonString  is : 閉じる
+2026-04-23 10:59:26,113 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:29,367 [main]  INFO ModelAndOptionTest:2240 - The pleaseselectdateString  is : 期間を指定してください。
+2026-04-23 10:59:29,367 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:30,483 [main]  INFO ModelAndOptionTest:2255 - The regionString  is : *地域：
+2026-04-23 10:59:30,483 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:31,613 [main]  INFO ModelAndOptionTest:2270 - The Startdate6String  is : *開始日時：
+2026-04-23 10:59:31,614 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:32,747 [main]  INFO ModelAndOptionTest:2285 - The EnddateString  is : *終了日時：
+2026-04-23 10:59:32,747 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:33,939 [main]  INFO ModelAndOptionTest:2300 - The UsagebuttonString  is : レポート
+2026-04-23 10:59:41,095 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:42,389 [main]  INFO ModelAndOptionTest:2320 - The ReportofissuerMFPModelandMFPOptionString  is : MFPモデルとオプションの発行状況
+2026-04-23 10:59:42,389 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:43,760 [main]  INFO ModelAndOptionTest:2336 - The IndexString  is : Index
+2026-04-23 10:59:43,760 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:45,129 [main]  INFO ModelAndOptionTest:2351 - The ModelorseriesString  is : Model/Series
+2026-04-23 10:59:45,129 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:46,414 [main]  INFO ModelAndOptionTest:2366 - The ExprortbuttonString  is : CSV出力
+2026-04-23 10:59:46,416 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:47,632 [main]  INFO ModelAndOptionTest:2381 - The CancelbuttonString  is : 閉じる
+2026-04-23 10:59:49,159 [main]  INFO BaseTest:119 - The Test case result is pass
+2026-04-23 10:59:49,284 [main]  INFO BaseTest:84 - Current browser is closed
+2026-04-23 10:59:49,409 [main]  INFO BaseTest:63 - Application started
+2026-04-23 10:59:49,410 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 10:59:49,410 [main]  INFO BaseTest:63 - Application started
+2026-04-23 10:59:49,410 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 10:59:53,661 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login
+2026-04-23 11:05:00,270 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,282 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,295 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,307 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,320 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,327 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,347 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,360 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,373 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,389 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,401 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,413 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,428 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,440 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,451 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,464 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,475 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,488 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,501 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,513 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,524 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,528 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,549 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,561 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,573 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,584 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,596 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,607 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,613 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 11:05:00,772 [main]  INFO BaseTest:84 - Current browser is closed
+2026-04-23 11:05:00,909 [main]  INFO BaseTest:86 - All the browser is quit
+2026-04-23 11:05:00,910 [main]  INFO BaseTest:63 - Application started
+2026-04-23 11:05:00,910 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 11:05:00,910 [main]  INFO BaseTest:63 - Application started
+2026-04-23 11:05:00,910 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 11:05:05,101 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login

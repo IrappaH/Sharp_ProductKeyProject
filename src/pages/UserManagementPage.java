@@ -10,14 +10,7 @@ import cocoro.pages.BasePage;
 public class UserManagementPage extends BasePage {
 
 	public UserManagementPage(RemoteWebDriver driver) throws Exception {
-		super(driver);
-		// TODO Auto-generated constructor stub
-	}
-
-	public UIControl getUsermangString() throws Exception {
-		waitForControlToDisplay("getUsermangString");
-		return this.uiControl("getUsermangString");
-
+		super(driver);	
 	}
 
 	public UIControl homePagelogoimg() throws Exception {
@@ -50,15 +43,7 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("getSystemMenu");
 	}
 
-	public UIControl getMyAccountBtn() throws Exception {
-		waitForControlToDisplay("getMyAccountBtn");
-		return this.uiControl("getMyAccountBtn");
-	}
 
-	public UIControl getLogoutBtn() throws Exception {
-		waitForControlToDisplay("getLogoutBtn");
-		return this.uiControl("getLogoutBtn");
-	}
 
 	public String getHomePageTitle() throws Exception {
 		waitForControlToDisplay("homePagetitle");
@@ -82,19 +67,19 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("logoutBtn");
 	}
 
-	public UIControl getadministratorTab() throws Exception {
+	public UIControl getAdministratorTab() throws Exception {
 		waitForControlToDisplay("administratorTab");
 		return this.uiControl("administratorTab");
 	}
 
-	public UIControl getuserTab() throws Exception {
+	public UIControl getUserTab() throws Exception {
 		waitForControlToDisplay("userTab");
 		return this.uiControl("userTab");
 	}
 
 	public UIControl getAdministratorID() throws Exception {
-		waitForControlToDisplay("AdministratorID");
-		return this.uiControl("AdministratorID");
+		waitForControlToDisplay("AdministratorIDstring");
+		return this.uiControl("AdministratorIDstring");
 	}
 
 	public UIControl getName() throws Exception {
@@ -102,9 +87,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("name");
 	}
 
-	public UIControl getName1() throws Exception {
-		waitForControlToDisplay("name1");
-		return this.uiControl("name1");
+	public UIControl getNameFromUsertabHeader() throws Exception {
+		waitForControlToDisplay("NameFromUsertabHeader");
+		return this.uiControl("NameFromUsertabHeader");
 	}
 
 	public UIControl getemailAddress() throws Exception {
@@ -112,9 +97,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("emailAddress");
 	}
 
-	public UIControl getemailAddress1() throws Exception {
-		waitForControlToDisplay("emailAddress1");
-		return this.uiControl("emailAddress1");
+	public UIControl getEmailAddressFrmUserTab() throws Exception {
+		waitForControlToDisplay("emailAddressFrmUserTab");
+		return this.uiControl("emailAddressFrmUserTab");
 	}
 
 	public UIControl getRegion() throws Exception {
@@ -122,9 +107,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("region");
 	}
 
-	public UIControl getUserType() throws Exception {
-		waitForControlToDisplay("UserType");
-		return this.uiControl("UserType");
+	public UIControl getUserTypeFrmUserTab() throws Exception {
+		waitForControlToDisplay("UserTypeFrmUserTab");
+		return this.uiControl("UserTypeFrmUserTab");
 	}
 
 	public UIControl Newadministratorregistrationstring() throws Exception {
@@ -137,9 +122,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("newadministratorstring");
 	}
 
-	public UIControl AdministratorIDstring() throws Exception {
-		waitForControlToDisplay("AdministratorIDstring");
-		return this.uiControl("AdministratorIDstring");
+	public UIControl AdministratorIDStringFrmCreateNew() throws Exception {
+		waitForControlToDisplay("AdministratorIDStringFrmCreateNew");
+		return this.uiControl("AdministratorIDStringFrmCreateNew");
 	}
 
 	public UIControl Administratornamestring1() throws Exception {
@@ -222,9 +207,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("Action");
 	}
 
-	public UIControl getAction1() throws Exception {
-		waitForControlToDisplay("Action1");
-		return this.uiControl("Action1");
+	public UIControl getActionFrmUserTab() throws Exception {
+		waitForControlToDisplay("ActionFrmUserTab");
+		return this.uiControl("ActionFrmUserTab");
 	}
 
 	public UIControl getCreatebutton() throws Exception {
@@ -232,9 +217,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("Createbutton");
 	}
 
-	public UIControl getCreatebutton1() throws Exception {
-		waitForControlToDisplay("Createbutton1");
-		return this.uiControl("Createbutton1");
+	public UIControl createButtonFrmUserTab() throws Exception {
+		waitForControlToDisplay("CreatebuttonFrmUserTab");
+		return this.uiControl("CreatebuttonFrmUserTab");
 	}
 
 	public UIControl getCreateNewbutton() throws Exception {
@@ -242,9 +227,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("CreateNewbutton");
 	}
 
-	public UIControl getCreateNewbutton1() throws Exception {
-		waitForControlToDisplay("CreateNewbutton1");
-		return this.uiControl("CreateNewbutton1");
+	public UIControl getCreateNewbuttonFrmUserTab() throws Exception {
+		waitForControlToDisplay("CreateNewbuttonFrmUserTab");
+		return this.uiControl("CreateNewbuttonFrmUserTab");
 	}
 
 	public UIControl getCancelButton() throws Exception {
@@ -252,9 +237,9 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("CancelButton");
 	}
 
-	public UIControl getCancelButton1() throws Exception {
-		waitForControlToDisplay("CancelButton1");
-		return this.uiControl("CancelButton1");
+	public UIControl getCancelButtonFrmUserTab() throws Exception {
+		waitForControlToDisplay("CancelButtonFrmUserTab");
+		return this.uiControl("CancelButtonFrmUserTab");
 	}
 
 	public UIControl Newuserregistrationstring() throws Exception {
@@ -282,24 +267,24 @@ public class UserManagementPage extends BasePage {
 		return this.uiControl("UseIDstring");
 	}
 
-	public UIControl Usernamestring() throws Exception {
-		waitForControlToDisplay("Usernamestring");
-		return this.uiControl("Usernamestring");
+	public UIControl getUserNameString() throws Exception {
+		waitForControlToDisplay("UserNameString");
+		return this.uiControl("UserNameString");
 	}
 
-	public UIControl passwordstring() throws Exception {
-		waitForControlToDisplay("passwordstring");
-		return this.uiControl("passwordstring");
+	public UIControl getPasswordString() throws Exception {
+		waitForControlToDisplay("passwordString");
+		return this.uiControl("passwordString");
 	}
 
-	public UIControl Reenterpasswordstring() throws Exception {
-		waitForControlToDisplay("Reenterpasswordstring");
-		return this.uiControl("Reenterpasswordstring");
+	public UIControl getReEnterPasswordString() throws Exception {
+		waitForControlToDisplay("ReEnterPasswordString");
+		return this.uiControl("ReEnterPasswordString");
 	}
 
-	public UIControl Lockcontrol1string() throws Exception {
-		waitForControlToDisplay("Lockcontrol1string");
-		return this.uiControl("Lockcontrol1string");
+	public UIControl getLockControlStringFrmUsertab() throws Exception {
+		waitForControlToDisplay("LockControlStringFrmUsertab");
+		return this.uiControl("LockControlStringFrmUsertab");
 	}
 
 	public UIControl getActiondropdown() throws Exception {
@@ -330,8 +315,8 @@ public class UserManagementPage extends BasePage {
 	}
 
 	public UIControl getUserID() throws Exception {
-		waitForControlToDisplay("UserID");
-		return this.uiControl("UserID");
+		waitForControlToDisplay("UserIDFrmUserTab");
+		return this.uiControl("UserIDFrmUserTab");
 	}
 
 	public UIControl getProductKey() throws Exception {
@@ -347,6 +332,11 @@ public class UserManagementPage extends BasePage {
 	public UIControl SystemString() throws Exception {
 		waitForControlToDisplay("SystemString");
 		return this.uiControl("SystemString");
+	}
+
+	public UIControl getStringRegNewUser() throws Exception {
+		waitForControlToDisplay("StringRegNewUser");
+		return this.uiControl("StringRegNewUser");
 	}
 
 }

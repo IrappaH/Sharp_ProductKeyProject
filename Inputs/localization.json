@@ -73,7 +73,7 @@
       "English": "region"
     },
     "UserType": {
-      "Japanese": "ユーザタイプ",
+      "Japanese": "ユーザタイプ",      
       "English": "UserType"
     },
     "action": {
@@ -733,8 +733,8 @@
       "English": "*End Date"
     },
     "starUsertype": {
-      "Japanese": "*ユーザタイプ",
-      "English": "*User Type"
+      "Japanese": "* ユーザタイプ",
+      "English": "* User Type"
     },
     "Create": {
       "Japanese": "新規作成",
@@ -796,6 +796,14 @@
      "Japanese": "終了日時",
      "English": "End Date"
    },
+   
+   "ERgetNewRegUsr":{
+   "Japanese": "ユーザを新規に登録してください。\n下記のすべての項目に入力してください。",
+     "English": "Please register a new user.\n Please fill in all the fields below."
+   },
+   
+   
+   
    "UsertypString":{
     "Japanese": "ユーザタイプ",
      "English": "User Type"
@@ -940,6 +948,7 @@
    "Japanese": "期間を指定してください。",
      "English": "Please select date."
    },
+   
    "region1":{
     "Japanese": "*地域：",
      "English": "*Region："

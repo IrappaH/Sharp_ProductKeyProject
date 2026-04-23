@@ -18,11 +18,11 @@ import pages.HomePage;
 import pages.LoginPage;
 import pages.ModelAndOptionPage;
 import tests.InitialTestSetup;
+import util.CSPErrorDetection;
 
 public class ModelAndOptionTest extends InitialTestSetup {
-	HomePage landingHomePage = null;
-	ModelAndOptionPage modeloptionPage = null;
-	String projectPath = System.getProperty("user.dir");
+	private HomePage homePage = null;
+	private ModelAndOptionPage modeloptionPage = null;
 	private SoftAssert softassert = null;
 
 	@BeforeClass(alwaysRun = true)
@@ -33,18 +33,25 @@ public class ModelAndOptionTest extends InitialTestSetup {
 		LoginPage loginPage = goToLoginPage();
 		loginPage.userNameTxtbox().sendKeys(getConfiguredUser());
 		loginPage.passwordTxtbox().sendKeys(getConfiguredPassword());
-		landingHomePage = loginPage.homePage();
-		landingHomePage.getModelAndOptionTab().click();
-		modeloptionPage = new ModelAndOptionPage(getDriver());
+		homePage = loginPage.homePage();
+		homePage.getModelAndOptionMenu().click();
 
 	}
 
 	@Test(priority = 1, groups = { "StringVerification", "UI" })
-	public void VerifyModeloptionsStringIsDisplayed() throws Exception {
+	public void verifyModeloptionsStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that Modeloptions menu's is string is displayed");
 		softassert = new SoftAssert();
-		landingHomePage.getModelAndOptionTab().click();
 		modeloptionPage = new ModelAndOptionPage(getDriver());
+		boolean detectCSPError = CSPErrorDetection.detectCSPError(getDriver());
+		if (detectCSPError == true) {
+			test.log(LogStatus.FAIL, "The CSP is detected... : " + detectCSPError);
+		} else {
+			test.log(LogStatus.PASS, "No CSP found....: ");
+		}
+		String usermngString = homePage.getUsermanagementMenu().getText();
+		softassert.assertEquals(usermngString, getLocalizedMessage("UsermangString"));
+
 		UIControl ModeloptionsString = modeloptionPage.getModeloptionsString();
 		softassert.assertEquals(ModeloptionsString.getText(), getLocalizedMessage("ModeloptionsString"));
 		if (ModeloptionsString.getText().equals(getLocalizedMessage("ModeloptionsString"))) {
@@ -58,7 +65,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 
 	
 	@Test(priority = 2, groups = { "StringVerification", "UI" })
-	public void VerifyModeloptionsfixStringIsDisplayed() throws Exception {
+	public void verifyModeloptionsfixStringIsDisplayed() throws Exception {
 		setTestDesc("Verify that ModeloptionsfixString string is displayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getModeloptionsfixString().click();
@@ -75,7 +82,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 3, groups = { "StringVerification", "UI" })
-	public void VerifyMaintainModelStringIsDisplayed() throws Exception {
+	public void verifyMaintainModelStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyMaintainModelStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl MaintainModelString = modeloptionPage.getMaintainModelString();
@@ -90,7 +97,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 4, groups = { "StringVerification", "UI" })
-	public void VerifyMaintainoptionStringIsDisplayed() throws Exception {
+	public void verifyMaintainoptionStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyMaintainoptionStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl MaintainoptionString = modeloptionPage.getMaintainoption();
@@ -105,7 +112,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 5, groups = { "StringVerification", "UI" })
-	public void VerifyUsageReportStringIsDisplayed() throws Exception {
+	public void verifyUsageReportStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyUsageReportStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl UsageReportString = modeloptionPage.getUsageReport();
@@ -120,7 +127,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 6, groups = { "StringVerification", "UI" })
-	public void VerifyReportModelandoptionStringIsDisplayed() throws Exception {
+	public void verifyReportModelandoptionStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyReportModelandoptionStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl ReportModelandoptionString = modeloptionPage.getReportModelandoption();
@@ -137,7 +144,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 7, groups = { "StringVerification", "UI" })
-	public void VerifyModelIDisDisplayed() throws Exception {
+	public void verifyModelIDisDisplayed() throws Exception {
 		setTestDesc("VerifyModelIDisDisplayed");
 		softassert = new SoftAssert();
 		UIControl ModelID = modeloptionPage.getModelID();
@@ -152,7 +159,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 8, groups = { "StringVerification", "UI" })
-	public void VerifySeriesnameisDisplayed() throws Exception {
+	public void verifySeriesnameisDisplayed() throws Exception {
 		setTestDesc("VerifySeriesnameisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Seriesname = modeloptionPage.getSeriesname();
@@ -167,7 +174,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 9, groups = { "StringVerification", "UI" })
-	public void VerifyModelnameisDisplayed() throws Exception {
+	public void verifyModelnameisDisplayed() throws Exception {
 		setTestDesc("VerifyModelnameisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Modelname = modeloptionPage.getModelname();
@@ -182,7 +189,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 10, groups = { "StringVerification", "UI" })
-	public void VerifyOptionlistisDisplayed() throws Exception {
+	public void verifyOptionlistisDisplayed() throws Exception {
 		setTestDesc("VerifyOptionlistisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Optionlist = modeloptionPage.getOptionlist();
@@ -197,7 +204,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 11, groups = { "StringVerification", "UI" })
-	public void VerifyCreatebuttonIsDisplayed() throws Exception {
+	public void verifyCreatebuttonIsDisplayed() throws Exception {
 		setTestDesc("VerifyCreatebuttonIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl Createbutton = modeloptionPage.getCreatebutton();
@@ -212,7 +219,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 12, groups = { "StringVerification", "UI" })
-	public void VerifyImportbuttonIsDisplayed() throws Exception {
+	public void verifyImportbuttonIsDisplayed() throws Exception {
 		setTestDesc("VerifyImportbuttonIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl Importbutton = modeloptionPage.getImportbutton();
@@ -227,7 +234,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 13, groups = { "StringVerification", "UI" })
-	public void VerifyExportbuttonIsDisplayed() throws Exception {
+	public void verifyExportbuttonIsDisplayed() throws Exception {
 		setTestDesc("VerifyExportbuttonIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl Exportbutton = modeloptionPage.getExportbutton();
@@ -242,7 +249,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 14, groups = { "StringVerification", "UI" })
-	public void VerifyCreatenewMFPInformationStringIsDisplayed() throws Exception {
+	public void verifyCreatenewMFPInformationStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyCreatenewMFPInformationStringIsDisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getCreatebutton().click();
@@ -258,7 +265,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 15, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOptionlistStringIsDisplayed() throws Exception {
+	public void verifyMFPOptionlistStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyMFPOptionlistStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPOptionlist = modeloptionPage.getMFPOptionlist();
@@ -273,7 +280,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 16, groups = { "StringVerification", "UI" })
-	public void VerifyCountryControlflagStringIsDisplayed() throws Exception {
+	public void verifyCountryControlflagStringIsDisplayed() throws Exception {
 		setTestDesc("VerifyCountryControlflagStringIsDisplayed");
 		softassert = new SoftAssert();
 		UIControl CountryControlflag = modeloptionPage.getCountryControlflag();
@@ -288,7 +295,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 17, groups = { "StringVerification", "UI" })
-	public void VerifyModelIDStringisDisplayed() throws Exception {
+	public void verifyModelIDStringisDisplayed() throws Exception {
 		setTestDesc("VerifyModelIDisDisplayed");
 		softassert = new SoftAssert();
 		UIControl ModelIDString = modeloptionPage.getModelIDString();
@@ -303,7 +310,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 18, groups = { "StringVerification", "UI" })
-	public void VerifySeriesnameStringisDisplayed() throws Exception {
+	public void verifySeriesnameStringisDisplayed() throws Exception {
 		setTestDesc("VerifySeriesnameisDisplayed");
 		softassert = new SoftAssert();
 		UIControl SeriesnameString = modeloptionPage.getSeriesnameString();
@@ -318,7 +325,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 19, groups = { "StringVerification", "UI" })
-	public void VerifyModelnameStringisDisplayed() throws Exception {
+	public void verifyModelnameStringisDisplayed() throws Exception {
 		setTestDesc("VerifyModelnameisDisplayed");
 		softassert = new SoftAssert();
 		UIControl ModelnameString = modeloptionPage.getModelnameString();
@@ -333,7 +340,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 20, groups = { "StringVerification", "UI" })
-	public void VerifyStatusdropdownisDisplayed() throws Exception {
+	public void verifyStatusdropdownisDisplayed() throws Exception {
 		setTestDesc("VerifyStatusdropdownisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Statusdropdown = modeloptionPage.getStatusdropdown();
@@ -348,7 +355,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 21, groups = { "StringVerification", "UI" })
-	public void VerifyStartdateisDisplayed() throws Exception {
+	public void verifyStartdateisDisplayed() throws Exception {
 		setTestDesc("VerifyStartdateisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate = modeloptionPage.getStartdate();
@@ -363,7 +370,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 22, groups = { "StringVerification", "UI" })
-	public void VerifyEnddateisDisplayed() throws Exception {
+	public void verifyEnddateisDisplayed() throws Exception {
 		setTestDesc("VerifyEnddateisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate = modeloptionPage.getEnddate();
@@ -378,7 +385,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 23, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOptionStringisDisplayed() throws Exception {
+	public void verifyMFPOptionStringisDisplayed() throws Exception {
 		setTestDesc("VerifyMFPOptionStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPOptionString = modeloptionPage.getMFPOption();
@@ -393,7 +400,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 24, groups = { "StringVerification", "UI" })
-	public void VerifyJapancopuntrycheckboxisDisplayed() throws Exception {
+	public void verifyJapancopuntrycheckboxisDisplayed() throws Exception {
 		setTestDesc("VerifyJapancopuntrycheckboxisDisplayed");
 		softassert = new SoftAssert();
 		UIControl JapanString = modeloptionPage.getJapanString();
@@ -408,7 +415,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 25, groups = { "StringVerification", "UI" })
-	public void VerifyAllCountriescheckboxisDisplayed() throws Exception {
+	public void verifyAllCountriescheckboxisDisplayed() throws Exception {
 		setTestDesc("VerifyAllCountriescheckboxisDisplayed");
 		softassert = new SoftAssert();
 		UIControl AllCountries = modeloptionPage.getAllCountries();
@@ -423,7 +430,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 26, groups = { "StringVerification", "UI" })
-	public void VerifyCreatenewbuttonisDisplayed() throws Exception {
+	public void verifyCreatenewbuttonisDisplayed() throws Exception {
 		setTestDesc("VerifyCreatenewbuttonisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Createnew = modeloptionPage.getCreatenew();
@@ -438,7 +445,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 27, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbuttonisDisplayed() throws Exception {
+	public void verifyCancelbuttonisDisplayed() throws Exception {
 		setTestDesc("VerifyCancelbuttonisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton = modeloptionPage.getCancelbutton();
@@ -454,7 +461,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 28, groups = { "StringVerification", "UI" })
-	public void VerifyImportanewMFPModelStringisDisplayed() throws Exception {
+	public void verifyImportanewMFPModelStringisDisplayed() throws Exception {
 		setTestDesc("VerifyImportanewMFPModelStringisDisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getImportbutton().click();
@@ -470,7 +477,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 29, groups = { "StringVerification", "UI" })
-	public void VerifyPleasespecifyaCSVfileStringisDisplayed() throws Exception {
+	public void verifyPleasespecifyaCSVfileStringisDisplayed() throws Exception {
 		setTestDesc("VerifyPleasespecifyaCSVfileStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl SpecifyCSVfile = modeloptionPage.getCSVfile();
@@ -485,7 +492,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 30, groups = { "StringVerification", "UI" })
-	public void VerifyCSVfileStringisDisplayed() throws Exception {
+	public void verifyCSVfileStringisDisplayed() throws Exception {
 		setTestDesc("VerifyCSVfileStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl CSVfile = modeloptionPage.getCSVfile1();
@@ -500,7 +507,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 31, groups = { "StringVerification", "UI" })
-	public void VerifyImportbuttonisDisplayed() throws Exception {
+	public void verifyImportbuttonisDisplayed() throws Exception {
 		setTestDesc("VerifyImportbuttonisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Import = modeloptionPage.getImport();
@@ -515,7 +522,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 32, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbuttontringisDisplayed() throws Exception {
+	public void verifyCancelbuttontringisDisplayed() throws Exception {
 		setTestDesc("VerifyCancelbuttontringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancel = modeloptionPage.getCancel();
@@ -531,7 +538,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 33, groups = { "StringVerification", "UI" })
-	public void VerifyExportMFPModelinformationStringisDisplayed() throws Exception {
+	public void verifyExportMFPModelinformationStringisDisplayed() throws Exception {
 		setTestDesc("VerifyExportMFPModelinformationStringisDisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getExportbutton().click();
@@ -549,7 +556,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 34, groups = { "StringVerification", "UI" })
-	public void VerifythefilewillbeexportewiththefollowingnameStringisDisplayed() throws Exception {
+	public void verifythefilewillbeexportewiththefollowingnameStringisDisplayed() throws Exception {
 		setTestDesc("VerifythefilewillbeexportewiththefollowingnameStringisDisplayed");
 		softassert = new SoftAssert();
 
@@ -567,7 +574,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 35, groups = { "StringVerification", "UI" }, enabled = false)
-	public void VerifyCSVfile1StringisDisplayed() throws Exception {
+	public void verifyCSVfile1StringisDisplayed() throws Exception {
 		setTestDesc("Verify CSV file String is Displayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getExportbutton().click();
@@ -588,7 +595,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 36, groups = { "StringVerification", "UI" })
-	public void VerifyexportbuttonStringisDisplayed() throws Exception {
+	public void verifyexportbuttonStringisDisplayed() throws Exception {
 		setTestDesc("VerifyexportbuttonStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl ExportbuttonString = modeloptionPage.getExportbuttonString();
@@ -604,7 +611,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 37, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbuttonStringisDisplayed() throws Exception {
+	public void verifyCancelbuttonStringisDisplayed() throws Exception {
 		setTestDesc("VerifyCancelbuttonStringisDisplayed");
 		softassert = new SoftAssert();
 
@@ -624,7 +631,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 38, groups = { "StringVerification", "UI" })
-	public void VerifyMFPModeldetailStringisdisplayed() throws Exception {
+	public void verifyMFPModeldetailStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPModeldetailStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getMFPModel().click();
@@ -640,7 +647,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 39, groups = { "StringVerification", "UI" })
-	public void VerifyMFPModelIDStringisdisplayed() throws Exception {
+	public void verifyMFPModelIDStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPModelIDStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPModelID = modeloptionPage.getMFPModelID();
@@ -655,7 +662,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 40, groups = { "StringVerification", "UI" })
-	public void VerifydetailsStringisdisplayed() throws Exception {
+	public void verifydetailsStringisdisplayed() throws Exception {
 		setTestDesc("VerifydetailsStringisdisplayeds");
 		softassert = new SoftAssert();
 		UIControl detailsString = modeloptionPage.getdetailsString();
@@ -670,7 +677,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 41, groups = { "StringVerification", "UI" })
-	public void VerifyMFPModelnameStringisdisplayed() throws Exception {
+	public void verifyMFPModelnameStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPModelnameStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPModelname = modeloptionPage.getMFPModelname();
@@ -685,7 +692,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 42, groups = { "StringVerification", "UI" })
-	public void VerifyStatusStringisdisplayed() throws Exception {
+	public void verifyStatusStringisdisplayed() throws Exception {
 		setTestDesc("VerifyStatusStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl StatusString = modeloptionPage.getStatusString();
@@ -700,7 +707,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 43, groups = { "StringVerification", "UI" })
-	public void VerifyStartdateStringisdisplayed() throws Exception {
+	public void verifyStartdateStringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdateStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl StartdateString = modeloptionPage.getStartdateString();
@@ -715,7 +722,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 44, groups = { "StringVerification", "UI" })
-	public void VerifyEnddateStringisdisplayed() throws Exception {
+	public void verifyEnddateStringisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddateStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl EnddateString = modeloptionPage.getEnddateString();
@@ -730,7 +737,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 45, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOptionlistStringisdisplayed() throws Exception {
+	public void verifyMFPOptionlistStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPOptionlistStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPOptionlistString = modeloptionPage.getMFPOptionlistString();
@@ -745,7 +752,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 46, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOptionStringisdisplayed() throws Exception {
+	public void verifyMFPOptionStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPOptionStringisdisplayeds");
 		softassert = new SoftAssert();
 		UIControl MFPOptionString = modeloptionPage.getMFPOptionString();
@@ -760,7 +767,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 47, groups = { "StringVerification", "UI" })
-	public void VerifyCountryControlflagStringisdisplayed() throws Exception {
+	public void verifyCountryControlflagStringisdisplayed() throws Exception {
 		setTestDesc("VerifyCountryControlflagStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl CountryControlflagString = modeloptionPage.getCountryControlflagString();
@@ -776,7 +783,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 48, groups = { "StringVerification", "UI" })
-	public void VerifyJapanStringisdisplayed() throws Exception {
+	public void verifyJapanStringisdisplayed() throws Exception {
 		setTestDesc("VerifyJapanStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl JapanString = modeloptionPage.getJapanCountryString();
@@ -791,7 +798,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 49, groups = { "StringVerification", "UI" })
-	public void VerifyAllCountriesStringisdisplayed() throws Exception {
+	public void verifyAllCountriesStringisdisplayed() throws Exception {
 		setTestDesc("VerifyAllCountriesStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl AllCountriesString = modeloptionPage.getAllCountriesString();
@@ -806,7 +813,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 50, groups = { "StringVerification", "UI" })
-	public void VerifyChangebuttonStringisdisplayed() throws Exception {
+	public void verifyChangebuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyChangebuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Changebutton = modeloptionPage.getChangebutton();
@@ -821,7 +828,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 51, groups = { "StringVerification", "UI" })
-	public void VerifyDeletebuttonStringisdisplayed() throws Exception {
+	public void verifyDeletebuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyDeletebuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Deletebutton = modeloptionPage.getDeletebutton();
@@ -836,7 +843,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 52, groups = { "StringVerification", "UI" })
-	public void VerifyClosebuttonStringisdisplayed() throws Exception {
+	public void verifyClosebuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyClosebuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Closebutton = modeloptionPage.getClosebutton();
@@ -851,7 +858,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 53, groups = { "StringVerification", "UI" })
-	public void VerifyDeleteMFPinformationStringisdisplayed() throws Exception {
+	public void verifyDeleteMFPinformationStringisdisplayed() throws Exception {
 		setTestDesc("VerifyDeleteMFPinformationStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getDeletebutton().click();
@@ -868,7 +875,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 54, groups = { "StringVerification", "UI" })
-	public void VerifyYesbuttonStringisdisplayed() throws Exception {
+	public void verifyYesbuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyYesbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Yesbutton = modeloptionPage.getYesbutton();
@@ -883,7 +890,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 55, groups = { "StringVerification", "UI" })
-	public void VerifyNobuttonStringisdisplayed() throws Exception {
+	public void verifyNobuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyNobuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Nobutton = modeloptionPage.getNobutton();
@@ -899,7 +906,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 56, groups = { "StringVerification", "UI" })
-	public void VerifyChangeMFPinformationStringisdisplayed() throws Exception {
+	public void verifyChangeMFPinformationStringisdisplayed() throws Exception {
 		setTestDesc("VerifyChangeMFPinformationStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getChangebutton().click();
@@ -916,7 +923,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 57, groups = { "StringVerification", "UI" })
-	public void VerifyModelIDString1isdisplayed() throws Exception {
+	public void verifyModelIDString1isdisplayed() throws Exception {
 		setTestDesc("VerifyModelIDString1isdisplayed");
 		softassert = new SoftAssert();
 		UIControl ModelIDString1 = modeloptionPage.getModelIDString1();
@@ -931,7 +938,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 58, groups = { "StringVerification", "UI" })
-	public void VerifydetailsString1isdisplayed() throws Exception {
+	public void verifydetailsString1isdisplayed() throws Exception {
 		setTestDesc("VerifydetailsString1isdisplayed");
 		softassert = new SoftAssert();
 		UIControl detailsString1 = modeloptionPage.getdetailsString1();
@@ -946,7 +953,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 59, groups = { "StringVerification", "UI" })
-	public void VerifyModelnameisdisplayed() throws Exception {
+	public void verifyModelnameisdisplayed() throws Exception {
 		setTestDesc("VerifyModelnameisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Modelname = modeloptionPage.getModelname1String();
@@ -961,7 +968,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 60, groups = { "StringVerification", "UI" })
-	public void VerifyStatusisdisplayed() throws Exception {
+	public void verifyStatusisdisplayed() throws Exception {
 		setTestDesc("VerifyStatusisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Status = modeloptionPage.getStatus();
@@ -976,7 +983,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 61, groups = { "StringVerification", "UI" })
-	public void VerifyStartdateisdisplayed() throws Exception {
+	public void verifyStartdateisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdateisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate = modeloptionPage.getStartdate1();
@@ -991,7 +998,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 62, groups = { "StringVerification", "UI" })
-	public void VerifyEnddateisdisplayed() throws Exception {
+	public void verifyEnddateisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddateisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate = modeloptionPage.getEnddate1();
@@ -1006,7 +1013,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 63, groups = { "StringVerification", "UI" })
-	public void VerifyMFPlistStringisdisplayed() throws Exception {
+	public void verifyMFPlistStringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPlistStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPlist = modeloptionPage.getMFPlist();
@@ -1021,7 +1028,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 64, groups = { "StringVerification", "UI" })
-	public void VerifyAvailableStringisdisplayed() throws Exception {
+	public void verifyAvailableStringisdisplayed() throws Exception {
 		setTestDesc("VerifyAvailableStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Available = modeloptionPage.getAvailable();
@@ -1036,7 +1043,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 65, groups = { "StringVerification", "UI" })
-	public void VerifyMFPOption1Stringisdisplayed() throws Exception {
+	public void verifyMFPOption1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyMFPOption1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl MFPOption1 = modeloptionPage.getMFPOption1();
@@ -1051,7 +1058,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 66, groups = { "StringVerification", "UI" })
-	public void VerifyControlflagStringisdisplayed() throws Exception {
+	public void verifyControlflagStringisdisplayed() throws Exception {
 		setTestDesc("VerifyControlflagStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Controlflag = modeloptionPage.getControlflag();
@@ -1066,7 +1073,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 67, groups = { "StringVerification", "UI" })
-	public void VerifyJapanCountryStringisdisplayed() throws Exception {
+	public void verifyJapanCountryStringisdisplayed() throws Exception {
 		setTestDesc("VerifyJapanCountryStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl JapanCountry = modeloptionPage.getJapanCountry();
@@ -1081,7 +1088,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 68, groups = { "StringVerification", "UI" })
-	public void VerifyAllCountryStringisdisplayed() throws Exception {
+	public void verifyAllCountryStringisdisplayed() throws Exception {
 		setTestDesc("VerifyAllCountryStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl AllCountry = modeloptionPage.getAllCountry();
@@ -1096,7 +1103,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 69, groups = { "StringVerification", "UI" })
-	public void VerifyUpdatebuttonisdisplayed() throws Exception {
+	public void verifyUpdatebuttonisdisplayed() throws Exception {
 		setTestDesc("VerifyUpdatebuttonisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Updatebutton = modeloptionPage.getUpdatebutton();
@@ -1111,7 +1118,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 70, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbuttonStringisdisplayed() throws Exception {
+	public void verifyCancelbuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl CancelbuttonString = modeloptionPage.getCancelbuttonString1();
@@ -1130,7 +1137,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 71, groups = { "StringVerification", "UI" })
-	public void VerifyOptionIDStringisdisplayed() throws Exception {
+	public void verifyOptionIDStringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionIDStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getMaintainoption().click();
@@ -1146,7 +1153,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 72, groups = { "StringVerification", "UI" })
-	public void VerifyPrefixStringisdisplayed() throws Exception {
+	public void verifyPrefixStringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrefixStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Prefix = modeloptionPage.getPrefix();
@@ -1161,7 +1168,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 73, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumberforcheckStringisdisplayed() throws Exception {
+	public void verifyPrimenumberforcheckStringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberforcheckStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumberforcheck = modeloptionPage.getPrimenumberforcheck();
@@ -1176,7 +1183,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 74, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumberStringisdisplayed() throws Exception {
+	public void verifyPrimenumberStringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumber = modeloptionPage.getPrimenumber();
@@ -1191,7 +1198,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 75, groups = { "StringVerification", "UI" })
-	public void VerifyCreatebutton1isdisplayed() throws Exception {
+	public void verifyCreatebutton1isdisplayed() throws Exception {
 		setTestDesc("VerifyCreatebutton1isdisplayed");
 		softassert = new SoftAssert();
 		UIControl Createbutton1 = modeloptionPage.getCreatebutton1();
@@ -1206,7 +1213,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 76, groups = { "StringVerification", "UI" })
-	public void VerifyImportbutton1isdisplayed() throws Exception {
+	public void verifyImportbutton1isdisplayed() throws Exception {
 		setTestDesc("VerifyImportbutton1isdisplayed");
 		softassert = new SoftAssert();
 		UIControl Importbutton1 = modeloptionPage.getImportbutton1();
@@ -1221,7 +1228,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 77, groups = { "StringVerification", "UI" })
-	public void VerifyExportbutton1isdisplayed() throws Exception {
+	public void verifyExportbutton1isdisplayed() throws Exception {
 		setTestDesc("VerifyExportbutton1isdisplayed");
 		softassert = new SoftAssert();
 		UIControl Exportbutton1 = modeloptionPage.getExportbutton1();
@@ -1236,7 +1243,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 78, groups = { "StringVerification", "UI" })
-	public void VerifyCreatenewMFPOptionisdisplayed() throws Exception {
+	public void verifyCreatenewMFPOptionisdisplayed() throws Exception {
 		setTestDesc("VerifyCreatenewMFPOptionisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getCreatebutton1().click();
@@ -1252,7 +1259,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 79, groups = { "StringVerification", "UI" })
-	public void VerifyOptionIDisdisplayed() throws Exception {
+	public void verifyOptionIDisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionIDisdisplayed");
 		softassert = new SoftAssert();
 		UIControl OptionIDString = modeloptionPage.getOptionIDString();
@@ -1267,7 +1274,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 80, groups = { "StringVerification", "UI" })
-	public void VerifyPrefixisdisplayed() throws Exception {
+	public void verifyPrefixisdisplayed() throws Exception {
 		setTestDesc("VerifyPrefixisdisplayed");
 		softassert = new SoftAssert();
 		UIControl PrefixString = modeloptionPage.getPrefixString();
@@ -1282,7 +1289,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 81, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumberforcheck1Stringisdisplayed() throws Exception {
+	public void verifyPrimenumberforcheck1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberforcheck1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumberforcheck1 = modeloptionPage.getPrimenumberforcheck1();
@@ -1297,7 +1304,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 82, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumber1Stringisdisplayed() throws Exception {
+	public void verifyPrimenumber1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumber1 = modeloptionPage.getPrimenumber1();
@@ -1312,7 +1319,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 83, groups = { "StringVerification", "UI" })
-	public void VerifyOptionNumberStringisdisplayed() throws Exception {
+	public void verifyOptionNumberStringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionNumberStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl OptionNumber = modeloptionPage.getOptionNumber();
@@ -1327,7 +1334,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 84, groups = { "StringVerification", "UI" })
-	public void VerifyStatus1Stringisdisplayed() throws Exception {
+	public void verifyStatus1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStatus1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Status1 = modeloptionPage.getStatus1();
@@ -1342,7 +1349,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 85, groups = { "StringVerification", "UI" })
-	public void VerifyStartdate1Stringisdisplayed() throws Exception {
+	public void verifyStartdate1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdate1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate2 = modeloptionPage.getStartdate2();
@@ -1357,7 +1364,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 86, groups = { "StringVerification", "UI" })
-	public void VerifyEnddate2isDisplayed() throws Exception {
+	public void verifyEnddate2isDisplayed() throws Exception {
 		setTestDesc("VerifyEnddate2isDisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate2 = modeloptionPage.getEnddate2();
@@ -1372,12 +1379,12 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 87, groups = { "StringVerification", "UI" })
-	public void VerifyUsertypeStringisDisplayed() throws Exception {
+	public void verifyUsertypeStringisDisplayed() throws Exception {
 		setTestDesc("VerifyUsertypeStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Usertype = modeloptionPage.getUsertype();
-		softassert.assertEquals(Usertype.getText(), getLocalizedMessage("starUsertype"));
-		if (Usertype.getText().equals(getLocalizedMessage("starUsertype"))) {
+		softassert.assertEquals(Usertype.getText(), getLocalizedMessage("Usertype1"));
+		if (Usertype.getText().equals(getLocalizedMessage("Usertype1"))) {
 			test.log(LogStatus.PASS, "The Usertype string is match : " + Usertype.getText());
 		} else {
 			test.log(LogStatus.FAIL, "The Usertype string is not match : " + Usertype.getText());
@@ -1387,7 +1394,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 88, groups = { "StringVerification", "UI" })
-	public void VerifyCreateStringisDisplayed() throws Exception {
+	public void verifyCreateStringisDisplayed() throws Exception {
 		setTestDesc("VerifyCreateStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Create = modeloptionPage.getCreate();
@@ -1402,7 +1409,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 89, groups = { "StringVerification", "UI" })
-	public void VerifyCancelStringisDisplayed() throws Exception {
+	public void verifyCancelStringisDisplayed() throws Exception {
 		setTestDesc("VerifyCancelStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancel1 = modeloptionPage.getCancel1();
@@ -1418,7 +1425,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 90, groups = { "StringVerification", "UI" })
-	public void VerifyImportMFPOptionfromCSVStringisDisplayed() throws Exception {
+	public void verifyImportMFPOptionfromCSVStringisDisplayed() throws Exception {
 		setTestDesc("VerifyImportMFPOptionfromCSVStringisDisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getImportbutton1().click();
@@ -1434,7 +1441,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 91, groups = { "StringVerification", "UI" })
-	public void VerifySelectfolderandspecifyfoldernameStringisDisplayed() throws Exception {
+	public void verifySelectfolderandspecifyfoldernameStringisDisplayed() throws Exception {
 		setTestDesc("VerifySelectfolderandspecifyCSVfilenameStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl Selectfolder = modeloptionPage.getSelectfolder();
@@ -1449,7 +1456,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 92, groups = { "StringVerification", "UI" })
-	public void VerifyCSVStringisDisplayed() throws Exception {
+	public void verifyCSVStringisDisplayed() throws Exception {
 		setTestDesc("VerifyCSVStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl CSVString = modeloptionPage.getCSVString();
@@ -1464,7 +1471,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 93, groups = { "StringVerification", "UI" })
-	public void VerifyImportStringisDisplayed() throws Exception {
+	public void verifyImportStringisDisplayed() throws Exception {
 		setTestDesc("VerifyImportStringisDisplayed");
 		softassert = new SoftAssert();
 		UIControl ImportString = modeloptionPage.getImportString();
@@ -1479,7 +1486,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 94, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton1isDisplayed() throws Exception {
+	public void verifyCancelbutton1isDisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton1isDisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton1 = modeloptionPage.getCancelbutton1();
@@ -1495,7 +1502,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 95, groups = { "StringVerification", "UI" })
-	public void VerifyExportMFPOptiontoCSVStringisdisplayed() throws Exception {
+	public void verifyExportMFPOptiontoCSVStringisdisplayed() throws Exception {
 		setTestDesc("VerifyExportMFPOptiontoCSVStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getExportbutton1().click();
@@ -1511,7 +1518,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 96, groups = { "StringVerification", "UI" })
-	public void VerifyExportbuttonStringisdisplayed() throws Exception {
+	public void verifyExportbuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyExportbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl ExportbuttonString = modeloptionPage.getExportbuttonString();
@@ -1527,7 +1534,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 97, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton2Stringisdisplayed() throws Exception {
+	public void verifyCancelbutton2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton = modeloptionPage.getCancelbuttonString();
@@ -1543,7 +1550,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 98, groups = { "StringVerification", "UI" })
-	public void VerifyDetailinformationofMFPOptionStringisdisplayed() throws Exception {
+	public void verifyDetailinformationofMFPOptionStringisdisplayed() throws Exception {
 		setTestDesc("VerifyDetailinformationofMFPOptionStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getMFPOption2().click();
@@ -1559,7 +1566,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 99, groups = { "StringVerification", "UI" })
-	public void VerifyOptionID1Stringisdisplayed() throws Exception {
+	public void verifyOptionID1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionID1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl OptionID1 = modeloptionPage.getOptionID1();
@@ -1574,7 +1581,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 100, groups = { "StringVerification", "UI" })
-	public void VerifyPrefix1Stringisdisplayed() throws Exception {
+	public void verifyPrefix1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrefix1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Prefix1 = modeloptionPage.getPrefix1();
@@ -1589,7 +1596,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 101, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumberforcheck2Stringisdisplayed() throws Exception {
+	public void verifyPrimenumberforcheck2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberforcheck2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumberforcheck2 = modeloptionPage.getPrimenumberforcheck2();
@@ -1605,7 +1612,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 102, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumber2Stringisdisplayed() throws Exception {
+	public void verifyPrimenumber2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberforcheck2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumber2 = modeloptionPage.getPrimenumber2();
@@ -1620,7 +1627,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 103, groups = { "StringVerification", "UI" })
-	public void VerifyOptionnumberStringisdisplayed() throws Exception {
+	public void verifyOptionnumberStringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionnumberStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Optionnumber1 = modeloptionPage.getOptionnumber1();
@@ -1635,7 +1642,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 104, groups = { "StringVerification", "UI" })
-	public void VerifyStatus2Stringisdisplayed() throws Exception {
+	public void verifyStatus2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStatus2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Status2 = modeloptionPage.getStatus2();
@@ -1650,7 +1657,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 105, groups = { "StringVerification", "UI" })
-	public void VerifyStartdate2Stringisdisplayed() throws Exception {
+	public void verifyStartdate2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdate2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate3 = modeloptionPage.getStartdate3();
@@ -1665,7 +1672,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 106, groups = { "StringVerification", "UI" })
-	public void VerifyEnddate2Stringisdisplayed() throws Exception {
+	public void verifyEnddate2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddate2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate3 = modeloptionPage.getEnddate3();
@@ -1680,7 +1687,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 107, groups = { "StringVerification", "UI" })
-	public void VerifyUsertypeStringisdisplayed() throws Exception {
+	public void verifyUsertypeStringisdisplayed() throws Exception {
 		setTestDesc("VerifyUsertypeStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl UsertypeString = modeloptionPage.getUsertypeString();
@@ -1695,7 +1702,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 108, groups = { "StringVerification", "UI" })
-	public void VerifyChangebutton1Stringisdisplayed() throws Exception {
+	public void verifyChangebutton1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyChangebutton1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Changebutton1 = modeloptionPage.getChangebutton1();
@@ -1710,7 +1717,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 109, groups = { "StringVerification", "UI" })
-	public void VerifyClosebutton1Stringisdisplayed() throws Exception {
+	public void verifyClosebutton1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyClosebutton1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Closebutton1 = modeloptionPage.getClosebutton1();
@@ -1726,7 +1733,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 110, groups = { "StringVerification", "UI" })
-	public void VerifyChangeMFPOptionStringisdisplayed() throws Exception {
+	public void verifyChangeMFPOptionStringisdisplayed() throws Exception {
 		setTestDesc("VerifyChangeMFPOptionStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl ChangeMFPOption = modeloptionPage.getChangeMFPOption();
@@ -1741,7 +1748,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 111, groups = { "StringVerification", "UI" })
-	public void VerifyCorrectMFPinformationStringisdisplayed() throws Exception {
+	public void verifyCorrectMFPinformationStringisdisplayed() throws Exception {
 		setTestDesc("VerifyCorrectMFPinformationStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl CorrectMFPinformation = modeloptionPage.getCorrectMFPinformation();
@@ -1757,7 +1764,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 112, groups = { "StringVerification", "UI" })
-	public void VerifyOptionID2Stringisdisplayed() throws Exception {
+	public void verifyOptionID2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionID2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl OptionID2 = modeloptionPage.getOptionID2();
@@ -1772,7 +1779,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 113, groups = { "StringVerification", "UI" })
-	public void VerifyPrefix2Stringisdisplayed() throws Exception {
+	public void verifyPrefix2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrefix2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Prefix2 = modeloptionPage.getPrefix2();
@@ -1787,7 +1794,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 114, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumberforcheck3Stringisdisplayed() throws Exception {
+	public void verifyPrimenumberforcheck3Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumberforcheck3Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumberforcheck3 = modeloptionPage.getPrimenumberforcheck3();
@@ -1803,7 +1810,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 115, groups = { "StringVerification", "UI" })
-	public void VerifyPrimenumber3Stringisdisplayed() throws Exception {
+	public void verifyPrimenumber3Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyPrimenumber3Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Primenumber3 = modeloptionPage.getPrimenumber3();
@@ -1818,7 +1825,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 116, groups = { "StringVerification", "UI" })
-	public void VerifyOptionnumber2Stringisdisplayed() throws Exception {
+	public void verifyOptionnumber2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyOptionnumber2Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Optionnumber2 = modeloptionPage.getOptionnumber2();
@@ -1833,7 +1840,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 117, groups = { "StringVerification", "UI" })
-	public void VerifyStatus3Stringisdisplayed() throws Exception {
+	public void verifyStatus3Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStatus3Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Status3 = modeloptionPage.getStatus3();
@@ -1848,7 +1855,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 118, groups = { "StringVerification", "UI" })
-	public void VerifyStartdate3Stringisdisplayed() throws Exception {
+	public void verifyStartdate3Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdate3Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate4 = modeloptionPage.getStartdate4();
@@ -1863,7 +1870,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 119, groups = { "StringVerification", "UI" })
-	public void VerifyEnddate4Stringisdisplayed() throws Exception {
+	public void verifyEnddate4Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddate4Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate4 = modeloptionPage.getEnddate4();
@@ -1878,7 +1885,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 120, groups = { "StringVerification", "UI" })
-	public void VerifyUsertype1Stringisdisplayed() throws Exception {
+	public void verifyUsertype1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyUsertype1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Usertype1 = modeloptionPage.getUsertype1();
@@ -1893,7 +1900,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 121, groups = { "StringVerification", "UI" })
-	public void VerifyUpdatebuttonStringisdisplayed() throws Exception {
+	public void verifyUpdatebuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyUpdatebuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl UpdatebuttonString = modeloptionPage.getUpdatebuttonString();
@@ -1909,7 +1916,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 122, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton1Stringisdisplayed() throws Exception {
+	public void verifyCancelbutton1Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton1Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton2 = modeloptionPage.getCancelbutton2();
@@ -1925,7 +1932,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 123, groups = { "StringVerification", "UI" })
-	public void VerifyPleaseselectdateStringisdisplayed() throws Exception {
+	public void verifyPleaseselectdateStringisdisplayed() throws Exception {
 		setTestDesc("VerifyPleaseselectdateStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getUsageReport().click();
@@ -1941,7 +1948,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 124, groups = { "StringVerification", "UI" })
-	public void VerifyStartdate5Stringisdisplayed() throws Exception {
+	public void verifyStartdate5Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdate5Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate5 = modeloptionPage.getStartdate5();
@@ -1956,7 +1963,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 125, groups = { "StringVerification", "UI" })
-	public void VerifyEnddate5Stringisdisplayed() throws Exception {
+	public void verifyEnddate5Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddate5Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate5 = modeloptionPage.getEnddate5();
@@ -1971,7 +1978,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 126, groups = { "StringVerification", "UI" })
-	public void VerifyReportStringisdisplayed() throws Exception {
+	public void verifyReportStringisdisplayed() throws Exception {
 		setTestDesc("VerifyReportStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl ReportString = modeloptionPage.getReportString();
@@ -1987,7 +1994,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 127, groups = { "StringVerification", "UI" })
-	public void VerifydateStringisdisplayed() throws Exception {
+	public void verifydateStringisdisplayed() throws Exception {
 		setTestDesc("VerifydateStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl date = modeloptionPage.getdate();
@@ -2002,7 +2009,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 128, groups = { "StringVerification", "UI" })
-	public void VerifyNumberofaccessesStringisdisplayed() throws Exception {
+	public void verifyNumberofaccessesStringisdisplayed() throws Exception {
 		setTestDesc("VerifyNumberofaccessesStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Numberofaccesses = modeloptionPage.getNumberofaccesses();
@@ -2017,7 +2024,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 129, groups = { "StringVerification", "UI" })
-	public void VerifyNumberofproductkeyissueStringisdisplayed() throws Exception {
+	public void verifyNumberofproductkeyissueStringisdisplayed() throws Exception {
 		setTestDesc("VerifyNumberofproductkeyissueStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Numberofproductkeyissue = modeloptionPage.getNumberofproductkeyissue();
@@ -2034,7 +2041,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 130, groups = { "StringVerification", "UI" })
-	public void VerifyInquiriesStringisdisplayed() throws Exception {
+	public void verifyInquiriesStringisdisplayed() throws Exception {
 		setTestDesc("VerifyInquiriesStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Inquiries = modeloptionPage.getInquiries();
@@ -2049,7 +2056,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 131, groups = { "StringVerification", "UI" })
-	public void VerifyReissueStringisdisplayed() throws Exception {
+	public void verifyReissueStringisdisplayed() throws Exception {
 		setTestDesc("VerifyReissueStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Reissue = modeloptionPage.getReissue();
@@ -2064,7 +2071,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 132, groups = { "StringVerification", "UI" })
-	public void VerifyReissueenquirybyemailStringisdisplayed() throws Exception {
+	public void verifyReissueenquirybyemailStringisdisplayed() throws Exception {
 		setTestDesc("VerifyReissueenquirybyemailStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Reissueenquirybyemail = modeloptionPage.getReissueenquirybyemail();
@@ -2080,7 +2087,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 133, groups = { "StringVerification", "UI" })
-	public void VerifyInquiryaboutissueerrorStringisdisplayed() throws Exception {
+	public void verifyInquiryaboutissueerrorStringisdisplayed() throws Exception {
 		setTestDesc("VerifyInquiryaboutissueerrorStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Inquiryaboutissueerror = modeloptionPage.getInquiryaboutissueerror();
@@ -2096,7 +2103,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 134, groups = { "StringVerification", "UI" })
-	public void VerifyInquiryaboutusageStringisdisplayed() throws Exception {
+	public void verifyInquiryaboutusageStringisdisplayed() throws Exception {
 		setTestDesc("VerifyInquiryaboutusageStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Inquiryaboutusage = modeloptionPage.getInquiryaboutusage();
@@ -2111,7 +2118,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 135, groups = { "StringVerification", "UI" })
-	public void VerifyBugfixingrequestStringisdisplayed() throws Exception {
+	public void verifyBugfixingrequestStringisdisplayed() throws Exception {
 		setTestDesc("VerifyBugfixingrequestStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Bugfixingrequest = modeloptionPage.getBugfixingrequest();
@@ -2126,7 +2133,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 136, groups = { "StringVerification", "UI" })
-	public void VerifyOtherenquiriesStringisdisplayed() throws Exception {
+	public void verifyOtherenquiriesStringisdisplayed() throws Exception {
 		setTestDesc("VerifyOtherenquiriesStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Otherenquiries = modeloptionPage.getOtherenquiries();
@@ -2141,7 +2148,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 137, groups = { "StringVerification", "UI" })
-	public void VerifyExprorttoCSVbuttonStringisdisplayed() throws Exception {
+	public void verifyExprorttoCSVbuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyExprorttoCSVbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl ExprorttoCSVbutton = modeloptionPage.getExprorttoCSVbutton();
@@ -2157,7 +2164,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 138, groups = { "StringVerification", "UI" })
-	public void VerifyExprortreportStringisdisplayed() throws Exception {
+	public void verifyExprortreportStringisdisplayed() throws Exception {
 		setTestDesc("VerifyExprortreportStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Exprortreport = modeloptionPage.getExprortreport();
@@ -2172,7 +2179,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 139, groups = { "StringVerification", "UI" })
-	public void VerifyExprortbuttonStringisdisplayed() throws Exception {
+	public void verifyExprortbuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyExprortbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Exprortbutton = modeloptionPage.getExportbutton2();
@@ -2187,7 +2194,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 140, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton3Stringisdisplayed() throws Exception {
+	public void verifyCancelbutton3Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton3Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton3 = modeloptionPage.getCancelbutton3();
@@ -2203,7 +2210,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 141, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton4Stringisdisplayed() throws Exception {
+	public void verifyCancelbutton4Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton4Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton4 = modeloptionPage.getCancelbutton4();
@@ -2219,7 +2226,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 142, groups = { "StringVerification", "UI" })
-	public void VerifypleaseselectdateStringisdisplayed() throws Exception {
+	public void verifypleaseselectdateStringisdisplayed() throws Exception {
 		setTestDesc("VerifypleaseselectdateStringisdisplayed");
 		softassert = new SoftAssert();
 		modeloptionPage.getReportModelandoption().click();
@@ -2235,7 +2242,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 142, groups = { "StringVerification", "UI" })
-	public void VerifyregionStringisdisplayed() throws Exception {
+	public void verifyregionStringisdisplayed() throws Exception {
 		setTestDesc("VerifyregionStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl region = modeloptionPage.getregion();
@@ -2250,7 +2257,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 143, groups = { "StringVerification", "UI" })
-	public void VerifyStartdate6Stringisdisplayed() throws Exception {
+	public void verifyStartdate6Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyStartdate6Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Startdate6 = modeloptionPage.getStartdate6();
@@ -2265,7 +2272,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 144, groups = { "StringVerification", "UI" })
-	public void VerifyEnddate6Stringisdisplayed() throws Exception {
+	public void verifyEnddate6Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyEnddate6Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Enddate6 = modeloptionPage.getEnddate6();
@@ -2280,7 +2287,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 145, groups = { "StringVerification", "UI" })
-	public void VerifyUsagebuttonStringisdisplayed() throws Exception {
+	public void verifyUsagebuttonStringisdisplayed() throws Exception {
 		setTestDesc("VerifyUsagebuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Usagebutton = modeloptionPage.getUsagebutton();
@@ -2296,7 +2303,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 146, groups = { "StringVerification", "UI" })
-	public void VerifyReportofissuerMFPModelandMFPOptionStringisdisplayed() throws Exception {
+	public void verifyReportofissuerMFPModelandMFPOptionStringisdisplayed() throws Exception {
 		setTestDesc("VerifyReportofissuerMFPModelandMFPOptionStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl ReportofissuerMFPModelandMFPOption = modeloptionPage.getReportofissuerMFPModelandMFPOption();
@@ -2316,7 +2323,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 147, groups = { "StringVerification", "UI" })
-	public void VerifyIndexStringisdisplayed() throws Exception {
+	public void verifyIndexStringisdisplayed() throws Exception {
 		setTestDesc("VerifyIndexStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Index = modeloptionPage.getIndex();
@@ -2331,7 +2338,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 148, groups = { "StringVerification", "UI" })
-	public void VerifyModelorseriesStringisdisplayed() throws Exception {
+	public void verifyModelorseriesStringisdisplayed() throws Exception {
 		setTestDesc("VerifyModelorseriesStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Modelorseries = modeloptionPage.getModelorseries();
@@ -2346,7 +2353,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 149, groups = { "StringVerification", "UI" })
-	public void VerifyExprortbutton2Stringisdisplayed() throws Exception {
+	public void verifyExprortbutton2Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyExprortbuttonStringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Exprortbutton = modeloptionPage.getExportbutton3();
@@ -2361,7 +2368,7 @@ public class ModelAndOptionTest extends InitialTestSetup {
 	}
 
 	@Test(priority = 150, groups = { "StringVerification", "UI" })
-	public void VerifyCancelbutton5Stringisdisplayed() throws Exception {
+	public void verifyCancelbutton5Stringisdisplayed() throws Exception {
 		setTestDesc("VerifyCancelbutton4Stringisdisplayed");
 		softassert = new SoftAssert();
 		UIControl Cancelbutton4 = modeloptionPage.getCancelbutton4();

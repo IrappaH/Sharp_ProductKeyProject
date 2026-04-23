@@ -9,10 +9,10 @@ import cocoro.tests.BaseTest;
 import pages.LoginPage;
 
 public class InitialTestSetup extends BaseTest{
-
 	
 	protected LoginPage goToLoginPage() throws Exception {		
 		getDriver().get(this.config.getConfigValue(ConfigType.URL));
+		logger.info("The URL is : "+this.config.getConfigValue(ConfigType.URL));		
 		return new LoginPage(getDriver());
 	}
 	
