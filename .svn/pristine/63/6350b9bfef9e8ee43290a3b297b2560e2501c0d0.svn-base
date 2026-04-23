@@ -1,0 +1,23 @@
+#Key-Value Pairs
+#Wed Oct 16 22:38:25 JST 2024
+Execution.build=Ver 2.8.0.8
+Execution.engr=Irappa Hukkeri
+Execution.env=windows 11
+browser=chrome
+language=Japanese
+port=6235
+#url=https://cocoro-office.shcloudio.com/storage/echobo/
+#url=https://m9.networkprint.jp/storage/echobo/
+#url=http://192.168.81.226:8080/AdminWeb/Login
+url=http://172.29.241.187:8080/AdminWeb/ManageUser
+server=latest build
+#UNAME = test5.cocoro@gmail.com
+#PASSWORD = Demo88Demo
+UNAME = admin@localhost
+PASSWORD = pk@Soft2cream
+wait.explicit=90
+wait.high=10000
+wait.implicit=45
+wait.medium=3000
+wait.small=1000
+#build_ = Ver.2.12.1-1

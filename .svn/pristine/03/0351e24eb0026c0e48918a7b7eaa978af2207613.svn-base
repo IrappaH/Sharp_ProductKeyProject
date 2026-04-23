@@ -1,0 +1,198 @@
+2026-04-23 12:05:59,188 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:05:59,188 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:05:59,188 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:05:59,188 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:06:04,581 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login
+2026-04-23 12:11:11,175 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,318 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,350 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,367 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,381 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,414 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,429 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,451 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,461 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,490 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,508 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,530 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,540 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,564 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,576 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,603 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,624 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,635 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,657 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,674 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,686 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,706 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,721 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,730 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,753 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,762 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,783 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,797 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,813 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,829 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,841 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,858 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,874 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,890 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,905 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,921 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,935 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,952 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,958 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,969 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:11,993 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,001 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,016 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,032 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,044 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,058 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,069 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,080 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,095 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,106 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,122 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,137 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,148 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,163 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,174 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,186 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,198 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,208 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,221 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,221 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,237 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,258 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,268 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,284 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,298 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,307 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,319 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,331 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,331 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,354 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,363 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,379 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,379 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,395 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,411 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,427 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,427 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,451 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,460 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,474 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,474 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,499 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,510 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,522 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,538 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,547 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,559 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,571 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,585 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,599 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,607 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,617 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,634 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,645 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,659 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,664 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,682 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,696 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,706 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,712 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,732 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,741 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,744 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,763 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,775 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,775 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,796 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,807 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,823 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,823 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,843 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,855 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,860 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,871 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,890 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,903 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,903 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,924 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,935 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,949 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,960 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,967 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,983 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,983 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:12,999 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,015 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,015 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,038 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,047 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,064 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,079 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,089 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,101 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,110 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,110 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,133 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,142 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,158 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,160 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,174 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,191 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,200 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,206 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,221 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,221 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,237 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,253 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,269 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,269 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,285 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:11:13,433 [main]  INFO BaseTest:84 - Current browser is closed
+2026-04-23 12:11:13,570 [main]  INFO BaseTest:86 - All the browser is quit
+2026-04-23 12:11:13,570 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:11:13,570 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:11:13,570 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:11:13,570 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:11:17,767 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login
+2026-04-23 12:16:22,112 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,128 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,144 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,160 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,175 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,175 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,191 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,207 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,223 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,239 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,255 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,272 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,272 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,286 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,301 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,317 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,317 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,333 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,350 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,364 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,364 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,380 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,405 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,422 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,427 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,446 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,459 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,459 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,475 [main]  INFO BaseTest:134 - The Test case result is skip
+2026-04-23 12:16:22,604 [main]  INFO BaseTest:84 - Current browser is closed
+2026-04-23 12:16:22,712 [main]  INFO BaseTest:86 - All the browser is quit
+2026-04-23 12:16:22,712 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:16:22,712 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:16:22,712 [main]  INFO BaseTest:63 - Application started
+2026-04-23 12:16:22,712 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 12:16:27,624 [main]  INFO InitialTestSetup:15 - The URL is : http://192.168.81.226:8080/AdminWeb/Login

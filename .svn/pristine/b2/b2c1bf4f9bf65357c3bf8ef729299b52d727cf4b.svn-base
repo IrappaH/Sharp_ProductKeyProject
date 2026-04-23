@@ -1,0 +1,5 @@
+2026-04-23 15:34:32,790 [main]  INFO BaseTest:63 - Application started
+2026-04-23 15:34:32,794 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 15:34:32,795 [main]  INFO BaseTest:63 - Application started
+2026-04-23 15:34:32,795 [main]  INFO BaseTest:66 - reporter is initialized
+2026-04-23 15:34:38,040 [main]  INFO InitialTestSetup:14 - The URL is : http://192.168.81.226:8080/AdminWeb/Login
