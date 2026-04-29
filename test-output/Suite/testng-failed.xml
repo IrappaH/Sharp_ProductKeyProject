@@ -4,17 +4,17 @@
   <parameter name="configfile" value="properties\chrome\config.properties"/>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="test.script.Login">
+      <class name="test.script.UserManagementAdminTab">
         <methods>
-          <include name="login"/>
           <include name="processTestContext"/>
           <include name="tearDown"/>
-          <include name="verifyModeloptionsStringIsDisplayed"/>
           <include name="startApplication"/>
+          <include name="login"/>
           <include name="closeBrowser"/>
+          <include name="verifyCreateNewPage"/>
           <include name="setupClassCommonSteps"/>
         </methods>
-      </class> <!-- test.script.Login -->
+      </class> <!-- test.script.UserManagementAdminTab -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
